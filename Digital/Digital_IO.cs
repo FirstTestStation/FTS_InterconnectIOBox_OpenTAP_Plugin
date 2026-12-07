@@ -19,9 +19,7 @@ namespace InterconnectIOBox.Digital
         // ToDo: Add property here for each parameter the end user should be able to change
         #endregion
 
-        [Output]
-        [Display("Data Read_only")]
-        public byte ReadData { get; private set; }
+
 
         public InterconnectIO IO_Instrument { get; set; }
         public enum DigAct
@@ -32,12 +30,19 @@ namespace InterconnectIOBox.Digital
             read_test
         }
 
-
         [Display("Action to Execute:", Group: "Ports byte Write/Read ", Order: 0.5, Description: "Write and/or read byte on selected ports, read data will be published.")]
         public DigAct SelectedAct { get; set; }
 
         [Display("Publish Results", Order: 6, Group: "Options", Description: "If checked, publish the read-back verification results. If unchecked, verification still runs and affects verdict, but no result is published.")]
         public bool PublishResults { get; set; } = true;
+
+        [Output]
+        [Display("Data Read from Port0", Group: "Data Read from Ports", Order: 1.9)]
+        public byte ReadDataPort0 { get; private set; }
+
+        [Output]
+        [Display("Data Read from Port1", Group: "Data Read from Ports", Order: 1.91)]
+        public byte ReadDataPort1 { get; private set; }
 
         [Display("Port0 Byte:", Group: "Port I/O Write/Read using Byte value", Order: 2, Collapsed: true, Description: "Write/Read Port0 byte value using decimal, hexadecimal, or binary values.(0: Input, 1: Output)")]
         public Enabled<byte> P0byte { get; set; }
@@ -181,6 +186,12 @@ namespace InterconnectIOBox.Digital
                 double.TryParse(response, out double value);
                 string test = "FAIL";
 
+                // A read actually happened here regardless of which of the three
+                // read-capable functions triggered it — set for all three, into
+                // whichever port's own property this call is for, so Port0 and
+                // Port1 results never overwrite each other in a single Run().
+                SetReadData(portNumber, (byte)value);
+
                 if (selectedFunction == DigAct.read_test || selectedFunction == DigAct.Write_read)
                 {
                     if (value == portValue)
@@ -199,8 +210,6 @@ namespace InterconnectIOBox.Digital
                 {
                     UpgradeVerdict(Verdict.Pass); // read_only
                     test = "PASS";
-                    ReadData = (byte)value;
-
                 }
 
                 if (PublishResults)
@@ -267,6 +276,12 @@ namespace InterconnectIOBox.Digital
                     double.TryParse(response, out double value);
                     string test = value == Convert.ToDouble(bitState) ? "PASS" : "FAIL";
 
+                    // Fold this bit's read value into the corresponding position of
+                    // this port's OWN ReadDataPortN — bits enabled across both ports
+                    // in the same Run() no longer collide into one shared property.
+                    byte mask = (byte)(1 << bit);
+                    byte current = portNumber == 0 ? ReadDataPort0 : ReadDataPort1;
+                    SetReadData(portNumber, value != 0 ? (byte)(current | mask) : (byte)(current & ~mask));
 
                     if (selectedFunction == DigAct.read_only)
                     {
@@ -300,6 +315,15 @@ namespace InterconnectIOBox.Digital
                     }
                 }
             }
+        }
+
+        // Only two ports exist (0/1), so a plain branch is simpler and cheaper
+        // than the reflection-based property lookup GetPortBitValue/IsBitEnabled
+        // use below for the 8 per-bit properties.
+        private void SetReadData(int portNumber, byte value)
+        {
+            if (portNumber == 0) ReadDataPort0 = value;
+            else ReadDataPort1 = value;
         }
 
         private byte GetPortBitValue(int portNumber, int bit)

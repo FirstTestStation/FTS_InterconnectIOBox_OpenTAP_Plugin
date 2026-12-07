@@ -14,8 +14,15 @@ $(GitVersion) - Gets the version from Git in the recommended format Major.Minor.
   <Owner>FirstTestStation</Owner>
   <Files>
     <File Path="Packages/FTS_InterconnectIOBox/InterconnectIOBox.dll" SourcePath="InterconnectIOBox.dll">
-        <SetAssemblyInfo Attributes="Version"/>
+      <SetAssemblyInfo Attributes="Version"/>
     </File>
+
+    <File Path="Packages/FTS_InterconnectIOBox/Validation/*.*" />
+
+    <!-- License -->
+    <File Path="Packages/FTS_InterconnectIOBox/LICENSE.txt" SourcePath="..\..\LICENSE"/>
   </Files>
+
+
 </Package>
 

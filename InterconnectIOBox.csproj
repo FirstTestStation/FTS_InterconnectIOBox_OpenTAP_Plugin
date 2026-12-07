@@ -17,10 +17,17 @@
     <CreateOpenTapPackage>true</CreateOpenTapPackage>
   </PropertyGroup>
 
-
-
   <ItemGroup>
-    <PackageReference Include="OpenTAP" Version="9.31.0" />
+    <PackageReference Include="OpenTAP" Version="9.32.3" />
   </ItemGroup>
+
+  <!-- Validation files: copied to the output at the same path as in package.xml -->
+  <ItemGroup>
+    <None Remove="Validation\**" />
+    <Content Include="Validation\**\*.*"
+             Link="Packages\FTS_InterconnectIOBox\Validation\%(RecursiveDir)%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+ 
 
 </Project>

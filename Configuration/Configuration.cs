@@ -144,7 +144,7 @@ namespace InterconnectIOBox.Configuration
                 return; // Exit the method if the value is invalid.
             }
 
-            string command = $"CFG:WRITE:EEPROM:STR {SelectedParameter}, '{Ptvalue}'";
+            string command = $"CFG:WRITE:EEPROM:STR {SelectedParameter} ,{Ptvalue}";
             Log.Info($"Sending SCPI command: {command}");
             IO_Instrument.ScpiCommand(command); // write parameter
             UpgradeVerdict(Verdict.Pass); // Mark the test step as passed.
@@ -166,7 +166,7 @@ namespace InterconnectIOBox.Configuration
     public class Rcfgp : Config
     {
 
-        [Display("Expected Value", Order: 3, Group: "Parameter Validation", Description: "If not empty, the value read will be checked against this expected value (case-insensitive).")]
+        [Display("Expected Value", Order: 3, Group: "Parameter Validation", Description : "If not empty, the full value read must match this expected value exactly (case-insensitive).")]
         public string ExpValue { get; set; }
 
         public Rcfgp()

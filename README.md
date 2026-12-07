@@ -1,6 +1,6 @@
 # FTS_InterconnectIOBox OpenTAP Plugin 800-1100-xxx
 
-The `FTS_InterconnectIOBox` is a plugin for OpenTAP, designed to facilitate the testing and validation of interconnect IO boxes within the **First Test Station (FTS)** project. This plugin provides a set of sequences and tools to automate the testing process, ensuring the functionality and reliability of the interconnect IO boxes.
+The `FTS_InterconnectIOBox` is a plugin for OpenTAP, designed to facilitate the testing and validation of interconnect IO boxes within the **First TestStation (FTS)** project. This plugin provides a set of sequences and tools to automate the testing process, ensuring the functionality and reliability of the interconnect IO boxes.
 
 ## Features
 
@@ -16,6 +16,10 @@ All the Test Steps required to control the **FTS_InterconnectIOBox** have been g
 - **SCPI**: Group of Test Steps to send predefined basic SCPI commands or manually send/query commands.
 - **System**: Group of Test Steps to control or read various system or software versions available on the box.
 - **ZModule**: Group of Test Steps to control the **Selftest Board**, facilitating command transmission and response between the box and the Selftest Board.
+
+**Note:** The SCPI commands used by this plugin are defined in the [InterconnectIO Master Firmware](https://github.com/FirstTestStation/InterconnectIO_Master_Firmware/) on GitHub.
+
+
 
 ---
 
@@ -193,7 +197,20 @@ Controls the `<ResultName>` portion of the output file, which follows the patter
 | **Selftest GPIO Command** | Group of I2C commands used to control GPIOs on the Selftest Board. |
 
 
+## Validation
 
+The OpenTAP plugin test steps have been verified by running a validation TapPlan. No other instrument was required to perform the validation.
+
+The validation of the test steps does not verify the functionality of the instrument; it only verifies that the test steps execute the commands and provide the expected answers.
+
+The validation TapPlan must not be considered a selftest of the instrument.
+
+The package ships the validation plans and the bench settings they need. They are installed under `Packages/FTS_InterconnectIOBox/Validation/`.
+
+| File | Purpose |
+|---|---|
+| `InterconnectIOBox_Validation.TapPlan` | Validation plan for the InterconnectIO Box |
+| `IoBox.TapSettings` | Bench settings: the InterconnectIOBox instrument entry named `IoBox` that the plans reference |
 
 
 ---
@@ -214,11 +231,21 @@ If the clone method is selected, follow these steps:
     - Click on the **`+`** button to open the file explorer, navigate to the cloned directory (`bin/release/*.TapPackage`), and select the **TapPackage** to install.
     - Once the installation is complete, close the Package Manager.
 
-## Plugin Modification
 
-- If modifications are required, follow the instructions from the [OpenTAP SDK YouTube tutorial](https://www.youtube.com/watch?v=BXTiCLEXcwI&list=PLdeXOCgDt7jhuDA_tVp3joJG0cV3Lzvo2&index=1) to set up the necessary environment.
-- Clone the plugin repository.
-- Load the `.csproj` file from the GitHub repository.
+## Build
+
+### Prerequisites
+- Visual Studio 2022 or later with the .NET 9 SDK (`net9.0-windows`)
+- OpenTAP 9.x (restored automatically through the `OpenTAP` NuGet package)
+
+### Build and Pack (Visual Studio)
+
+1. Set the package version in `package.xml` (`Version` attribute of the `<Package>` element); it is also applied to the DLL.
+2. Set the configuration to **Release** (the package is only created in Release).
+3. In Solution Explorer, right-click the project and select **Pack**.
+
+This builds the plugin and produces `InterconnectIOBox.<version>.TapPackage` containing the DLL, the validation files (`Validation/`: TapPlans and `IoBox.TapSettings`).
+
 
 ## License
 

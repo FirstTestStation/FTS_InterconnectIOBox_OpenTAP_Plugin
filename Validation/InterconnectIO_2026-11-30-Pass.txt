@@ -1,0 +1,1184 @@
+00:00:00.000000 ; TestPlan       ; Information ; Starting TestPlan 'InterconnectIO_Validation_[Verified]' on 11/30/2026 10:24:00, 83 of 83 TestSteps enabled.
+00:00:00.001064 ; FTS_DUT        ; Information ; Open FTS_DUT.
+00:00:00.001066 ; InterconnectIO ; Debug       ; Connecting to 'IoBox'
+00:00:00.001074 ; CSV            ; Information ; Resource "CSV" opened. [10.2 us]
+00:00:00.001075 ; Log            ; Information ; Resource "Log" opened. [12.5 us]
+00:00:00.001078 ; FTS_DUT        ; Information ; Resource "FTS_DUT" opened. [18.2 us]
+00:00:00.027498 ; TestPlan       ; Debug       ; Saved Test Plan XML [27.1 ms]
+00:00:00.080930 ; InterconnectIO ; Debug       ; SCPI >> *IDN? [21.4 ms]
+00:00:00.080934 ; InterconnectIO ; Debug       ; SCPI << FirstTestStation,InterconnectIO,500-1000-010SN00001,1.1 
+00:00:00.080940 ; InterconnectIO ; Information ; Now connected to: FirstTestStation,InterconnectIO,500-1000-010SN00001,1.1
+00:00:00.081192 ; InterconnectIO ; Debug       ; SCPI >> *CLS [222 us]
+00:00:00.176893 ; InterconnectIO ; Information ; Resource "InterconnectIO (IoBox)" opened. [175 ms]
+00:00:00.400746 ; Usage Statistics ; Information ; Resource "Usage Statistics" opened. [399 ms]
+00:00:00.403922 ; TestPlan       ; Debug       ; "Set 0.0: Load Validation TAP Settings" PrePlanRun completed. [20.1 us]
+00:00:00.403928 ; TestStep       ; Information ; Preparing to execute relay actions...
+00:00:00.403931 ; TestPlan       ; Debug       ; "Set 0.0: Turn OFF DUT Power" PrePlanRun completed. [17.5 us]
+00:00:00.403938 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Pico Slaves Disable/Enable" PrePlanRun completed. [4.09 us]
+00:00:00.403944 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Error Led OFF" PrePlanRun completed. [7.40 us]
+00:00:00.403948 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Port0: Output, Port1: Input" PrePlanRun completed. [3.40 us]
+00:00:00.403953 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Port0 Clear" PrePlanRun completed. [4.90 us]
+00:00:00.403957 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ set 0.1: Wait to complete " PrePlanRun completed. [4.70 us]
+00:00:00.403961 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Init GPIO Direction" PrePlanRun completed. [3.70 us]
+00:00:00.403965 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Set GPIO = 0" PrePlanRun completed. [4.00 us]
+00:00:00.403970 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ set 0.1: Wait to complete #2" PrePlanRun completed. [4.90 us]
+00:00:00.403973 ; TestStep       ; Information ; Preparing to execute open collector actions...
+00:00:00.403975 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Init OC = Open" PrePlanRun completed. [5.40 us]
+00:00:00.403997 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Disable I2C" PrePlanRun completed. [21.6 us]
+00:00:00.403999 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: OPC To complete Setup" PrePlanRun completed. [2.60 us]
+00:00:00.404003 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.0: *IDN? and *TST? check" PrePlanRun completed. [1.60 us]
+00:00:00.404006 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.1: Pico Slaves Disable/Enable with state check" PrePlanRun completed. [2.80 us]
+00:00:00.404009 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.2: Error LED ON with state check" PrePlanRun completed. [3.10 us]
+00:00:00.404012 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.3: Error LED OFF with state check" PrePlanRun completed. [3.00 us]
+00:00:00.404016 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.4 Read Full Configuration" PrePlanRun completed. [4.09 us]
+00:00:00.404022 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.5 Check PARTNUMBER Parameter" PrePlanRun completed. [5.70 us]
+00:00:00.404029 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Set 1.6 Write Configuration Parameter" PrePlanRun completed. [7.10 us]
+00:00:00.404031 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.7 Read Configuration Parameter" PrePlanRun completed. [2.20 us]
+00:00:00.404033 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Set 1.8 Set Default Configuration Parameter" PrePlanRun completed. [2.10 us]
+00:00:00.404038 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.0: Direction Port 0: Output, Port 1: Output" PrePlanRun completed. [2.90 us]
+00:00:00.404042 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.0: Port 0 = 0x55(85) write/read-back" PrePlanRun completed. [4.20 us]
+00:00:00.404049 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.1: Port 0 = 0xAA(170) write/read-back" PrePlanRun completed. [7.50 us]
+00:00:00.404052 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.2: Port 0 = 0xFF(255) write/read-back" PrePlanRun completed. [2.90 us]
+00:00:00.404054 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.3: Port 0 = 0x00(0) write/read-back" PrePlanRun completed. [2.20 us]
+00:00:00.404056 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.4: Port 1 = 0x55(85) write/read-back" PrePlanRun completed. [2.20 us]
+00:00:00.404062 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.5: Port 1 = 0xAA(170) write/read-back" PrePlanRun completed. [5.60 us]
+00:00:00.404065 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.6: Port 1 = 0xFF(255) write/read-back" PrePlanRun completed. [2.80 us]
+00:00:00.404068 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.7: Port 1 = 0x00(0) write/read-back" PrePlanRun completed. [3.20 us]
+00:00:00.404070 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.8: Port 1 = 0" PrePlanRun completed. [2.40 us]
+00:00:00.404073 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.8: Direction Port 0: Output, Port 1: Input" PrePlanRun completed. [3.00 us]
+00:00:00.404076 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.8: Port 0 = 0" PrePlanRun completed. [3.10 us]
+00:00:00.404081 ; TestPlan       ; Debug       ; "3.0-3.4 GPIO Read-back \ Test 3.0: GPIO direction read-back (M1IO0..FLAG output, CTRL input)" PrePlanRun completed. [3.40 us]
+00:00:00.404085 ; TestPlan       ; Debug       ; "3.0-3.4 GPIO Read-back \ Test 3.1: GPIO all High write/read-back" PrePlanRun completed. [3.60 us]
+00:00:00.404087 ; TestPlan       ; Debug       ; "3.0-3.4 GPIO Read-back \ Test 3.2: GPIO all Low write/read-back" PrePlanRun completed. [2.80 us]
+00:00:00.404090 ; TestPlan       ; Debug       ; "3.0-3.4 GPIO Read-back \ Test 3.3: GPIO M1IO0/S1IO8/FLAG High, M1IO1/S1IO9 Low write/read-back" PrePlanRun completed. [2.80 us]
+00:00:00.404093 ; TestPlan       ; Debug       ; "3.0-3.4 GPIO Read-back \ Test 3.4: GPIO M1IO1/S1IO9 High, M1IO0/S1IO8/FLAG Low write/read-back" PrePlanRun completed. [2.80 us]
+00:00:00.404096 ; TestPlan       ; Debug       ; "3.0-3.4 GPIO Read-back \ Set 3.5: Set GPIO = 0" PrePlanRun completed. [2.70 us]
+00:00:00.404101 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.0: Close BK1-CH0, BK2-CH1, BK3-CH2, BK4-CH3 (verify route)" PrePlanRun completed. [3.40 us]
+00:00:00.404103 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.1: Close BK1-CH1, BK2-CH2, BK3-CH3, BK4-CH4 (verify route)" PrePlanRun completed. [2.90 us]
+00:00:00.404106 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.2: Close BK1-CH2, BK2-CH3, BK3-CH4, BK4-CH5 (verify route)" PrePlanRun completed. [2.50 us]
+00:00:00.404108 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.3: Close BK1-CH3, BK2-CH4, BK3-CH5, BK4-CH6 (verify route)" PrePlanRun completed. [2.50 us]
+00:00:00.404111 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.4: Close BK1-CH4, BK2-CH5, BK3-CH6, BK4-CH7 (verify route)" PrePlanRun completed. [2.50 us]
+00:00:00.404114 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.5: Close BK1-CH5, BK2-CH6, BK3-CH7, BK4-CH8 (verify route)" PrePlanRun completed. [2.50 us]
+00:00:00.404117 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.6: Close BK1-CH6, BK2-CH7, BK3-CH8, BK4-CH0 (verify route)" PrePlanRun completed. [3.90 us]
+00:00:00.404120 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.7: Close BK1-CH7, BK2-CH8, BK3-CH0, BK4-CH1 (verify route)" PrePlanRun completed. [2.50 us]
+00:00:00.404123 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.8: Close BK1-CH8, BK2-CH0, BK3-CH1, BK4-CH2 (verify route)" PrePlanRun completed. [2.80 us]
+00:00:00.404126 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.9: Open all banks (verify route)" PrePlanRun completed. [3.30 us]
+00:00:00.404128 ; TestStep       ; Information ; Preparing to execute relay actions...
+00:00:00.404129 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Set 5.0: Turn-On 5VDC DUT Power" PrePlanRun completed. [1.90 us]
+00:00:00.404133 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Test 5.0: PWR Module bus voltage (0VDC), read Vdc" PrePlanRun completed. [4.20 us]
+00:00:00.404137 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Test 5.1: PWR Module zero current with no load, read I(mA)" PrePlanRun completed. [3.70 us]
+00:00:00.404140 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Test 5.2 ADC0 No voltage" PrePlanRun completed. [3.10 us]
+00:00:00.404143 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Test 5.3 ADC1 No voltage" PrePlanRun completed. [2.50 us]
+00:00:00.404145 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Test 5.4 VSYS voltage" PrePlanRun completed. [2.40 us]
+00:00:00.404147 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Test 5.5 Temperature Check" PrePlanRun completed. [2.20 us]
+00:00:00.404152 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Set 5.6  DAC Voltage" PrePlanRun completed. [4.09 us]
+00:00:00.404153 ; TestStep       ; Information ; Preparing to execute relay actions...
+00:00:00.404154 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.0: Open LPR1 and Close LPR2" PrePlanRun completed. [1.60 us]
+00:00:00.404156 ; TestStep       ; Information ; Preparing to execute relay actions...
+00:00:00.404157 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.1: Open LPR2 and Close LPR1" PrePlanRun completed. [2.70 us]
+00:00:00.404158 ; TestStep       ; Information ; Preparing to execute relay actions...
+00:00:00.404160 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.2: Open LPR1" PrePlanRun completed. [2.80 us]
+00:00:00.404161 ; TestStep       ; Information ; Preparing to execute relay actions...
+00:00:00.404162 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.3: Close HPR1" PrePlanRun completed. [2.50 us]
+00:00:00.404164 ; TestStep       ; Information ; Preparing to execute relay actions...
+00:00:00.404165 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.4: Open HPR1" PrePlanRun completed. [2.60 us]
+00:00:00.404167 ; TestStep       ; Information ; Preparing to execute relay actions...
+00:00:00.404168 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.5: Close SSR1" PrePlanRun completed. [3.40 us]
+00:00:00.404170 ; TestStep       ; Information ; Preparing to execute relay actions...
+00:00:00.404174 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.6: Open SSR1" PrePlanRun completed. [5.30 us]
+00:00:00.404179 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.0: Enable Master I2C (config read-back)" PrePlanRun completed. [3.90 us]
+00:00:00.404182 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.1: Disable Master I2C (config read-back)" PrePlanRun completed. [3.10 us]
+00:00:00.404186 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.2: Serial Config O72 @ 115200 (config read-back)" PrePlanRun completed. [3.40 us]
+00:00:00.404190 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.3: Serial Config N81 @ 38400 (config read-back)" PrePlanRun completed. [4.00 us]
+00:00:00.404193 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.4: Serial Config E61 @ 19200 (config read-back)" PrePlanRun completed. [3.30 us]
+00:00:00.404195 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.5: Serial Config N82 @ 57600 + Handshake (config read-back)" PrePlanRun completed. [2.00 us]
+00:00:00.404203 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Set 7.6: Disable Serial Config" PrePlanRun completed. [8.50 us]
+00:00:00.404206 ; TestPlan       ; Debug       ; "Set 8.0: Disable Master I2C" PrePlanRun completed. [276 us]
+00:00:00.404208 ; TestStep       ; Information ; Preparing to execute relay actions...
+00:00:00.404209 ; TestPlan       ; Debug       ; "Set 8.0: Turn-OFF DUT Power" PrePlanRun completed. [3.10 us]
+00:00:00.404210 ; TestPlan       ; Debug       ; PrePlanRun Methods completed [328 us]
+00:00:00.404282 ; TestPlan       ; Information ; "Dialog" started.
+00:00:02.108579 ; TestPlan       ; Information ; "Dialog" completed with verdict 'Pass'. [1.70 s]
+00:00:02.108753 ; TestPlan       ; Information ; "Set 0.0: Load Validation TAP Settings" started.
+00:00:02.108799 ; TestStep       ; Debug       ; Configuration successfully read. Primary settings file (raw string): IoBox.TapSettings
+00:00:02.108802 ; TestStep       ; Information ; Successfully verified TAP settings configuration strings.
+00:00:02.108814 ; TestStep       ; Warning     ; Discarding 28 pending result(s) from a previous test plan run.
+00:00:02.108816 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'TapSettings File Path'.
+00:00:02.108853 ; TestPlan       ; Information ; "Set 0.0: Load Validation TAP Settings" completed with verdict 'Pass'. [81.9 us]
+00:00:02.108911 ; TestPlan       ; Information ; "Set 0.0: Turn OFF DUT Power" started.
+00:00:02.108933 ; TestStep       ; Information ; Executing relay actions...
+00:00:02.108936 ; TestStep       ; Information ; Opening relay 5V_DUT
+00:00:02.108937 ; TestStep       ; Information ; Sending SCPI command: SYSTEM:OUTPUT OFF
+00:00:02.109233 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:OUTPUT OFF [248 us]
+00:00:02.109282 ; TestPlan       ; Information ; "Set 0.0: Turn OFF DUT Power" completed with verdict 'Pass'. [335 us]
+00:00:02.109329 ; TestPlan       ; Information ; "0.1 Resource Initialization" started.
+00:00:02.109385 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Pico Slaves Disable/Enable" started.
+00:00:02.109404 ; TestStep       ; Information ; Setting Pico Slaves OFF...
+00:00:02.109570 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:SLAVES OFF [159 us]
+00:00:02.210404 ; TestStep       ; Information ; Setting Pico Slaves ON...
+00:00:02.210621 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:SLAVES ON [178 us]
+00:00:02.210733 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Pico Slaves Disable/Enable" completed with verdict 'Pass'. [101 ms]
+00:00:02.210841 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Error Led OFF" started.
+00:00:02.210866 ; TestStep       ; Information ; Setting Error Red Led OFF...
+00:00:02.210979 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:LED:ERROR OFF [106 us]
+00:00:02.211015 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Error Led OFF" completed with verdict 'Pass'. [153 us]
+00:00:02.211109 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Port0: Output, Port1: Input" started.
+00:00:02.211132 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:DIRECTION:PORT0 255
+00:00:02.211245 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:DIRECTION:PORT0 255 [107 us]
+00:00:02.211247 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:DIRECTION:PORT1 0
+00:00:02.211343 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:DIRECTION:PORT1 0 [89.7 us]
+00:00:02.211392 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Port0: Output, Port1: Input" completed with verdict 'Pass'. [246 us]
+00:00:02.211478 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Port0 Clear" started.
+00:00:02.211504 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:OUT:PORT0 0
+00:00:02.211663 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:OUT:PORT0 0 [151 us]
+00:00:02.211726 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Port0 Clear" completed with verdict 'Pass'. [205 us]
+00:00:02.211796 ; TestPlan       ; Information ; "0.1 Resource Initialization \ set 0.1: Wait to complete " started.
+00:00:02.211827 ; TestStep       ; Information ; Sending SCPI command: *OPC?
+00:00:03.184892 ; InterconnectIO ; Debug       ; SCPI >> *OPC? [973 ms]
+00:00:03.184901 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:03.184905 ; TestStep       ; Information ; Response: 1 
+00:00:03.185048 ; TestPlan       ; Information ; "0.1 Resource Initialization \ set 0.1: Wait to complete " completed with verdict 'Pass'. [973 ms]
+00:00:03.185234 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Init GPIO Direction" started.
+00:00:03.185287 ; TestStep       ; Information ; Sending SCPI command for M1IO0: GPIO:DIRECTION:DEVICE0:GP0 1
+00:00:03.185623 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE0:GP0 1 [208 us]
+00:00:03.185629 ; TestStep       ; Information ; Sending SCPI command for M1IO1: GPIO:DIRECTION:DEVICE0:GP1 1
+00:00:03.185799 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE0:GP1 1 [151 us]
+00:00:03.185800 ; TestStep       ; Information ; Sending SCPI command for S1IO8: GPIO:DIRECTION:DEVICE1:GP8 1
+00:00:03.185911 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE1:GP8 1 [105 us]
+00:00:03.185913 ; TestStep       ; Information ; Sending SCPI command for S1IO9: GPIO:DIRECTION:DEVICE1:GP9 1
+00:00:03.186018 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE1:GP9 1 [101 us]
+00:00:03.186020 ; TestStep       ; Information ; Sending SCPI command for FLAG: GPIO:DIRECTION:DEVICE1:GP18 1
+00:00:03.186129 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE1:GP18 1 [105 us]
+00:00:03.186131 ; TestStep       ; Information ; Sending SCPI command for CTRL: GPIO:DIRECTION:DEVICE1:GP19 0
+00:00:03.186235 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE1:GP19 0 [96.9 us]
+00:00:03.186359 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Init GPIO Direction" completed with verdict 'Pass'. [1.05 ms]
+00:00:03.186491 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Set GPIO = 0" started.
+00:00:03.186527 ; TestStep       ; Information ; Sending SCPI command for M1IO0: GPIO:OUT:DEVICE0:GP0 0
+00:00:03.186672 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE0:GP0 0 [136 us]
+00:00:03.186678 ; TestStep       ; Information ; Sending SCPI command for M1IO1: GPIO:OUT:DEVICE0:GP1 0
+00:00:03.186822 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE0:GP1 0 [133 us]
+00:00:03.186825 ; TestStep       ; Information ; Sending SCPI command for S1IO8: GPIO:OUT:DEVICE1:GP8 0
+00:00:03.186935 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP8 0 [105 us]
+00:00:03.186936 ; TestStep       ; Information ; Sending SCPI command for S1IO9: GPIO:OUT:DEVICE1:GP9 0
+00:00:03.187087 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP9 0 [145 us]
+00:00:03.187088 ; TestStep       ; Information ; Sending SCPI command for FLAG: GPIO:OUT:DEVICE1:GP18 0
+00:00:03.187194 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP18 0 [100 us]
+00:00:03.187261 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Set GPIO = 0" completed with verdict 'Pass'. [726 us]
+00:00:03.187317 ; TestPlan       ; Information ; "0.1 Resource Initialization \ set 0.1: Wait to complete #2" started.
+00:00:03.187340 ; TestStep       ; Information ; Sending SCPI command: *OPC?
+00:00:04.912924 ; InterconnectIO ; Debug       ; SCPI >> *OPC? [1.72 s]
+00:00:04.912940 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:04.912946 ; TestStep       ; Information ; Response: 1 
+00:00:04.913211 ; TestPlan       ; Information ; "0.1 Resource Initialization \ set 0.1: Wait to complete #2" completed with verdict 'Pass'. [1.72 s]
+00:00:04.913442 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Init OC = Open" started.
+00:00:04.913510 ; TestStep       ; Information ; Executing relay actions...
+00:00:04.913515 ; TestStep       ; Information ; Opening transistor OC1
+00:00:04.913516 ; TestStep       ; Information ; Sending SCPI command: ROUTE:OPEN:OC OC1
+00:00:04.913791 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:OPEN:OC OC1 [222 us]
+00:00:04.913793 ; TestStep       ; Information ; Opening transistor OC2
+00:00:04.913794 ; TestStep       ; Information ; Sending SCPI command: ROUTE:OPEN:OC OC2
+00:00:04.913928 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:OPEN:OC OC2 [123 us]
+00:00:04.913930 ; TestStep       ; Information ; Opening transistor OC3
+00:00:04.913931 ; TestStep       ; Information ; Sending SCPI command: ROUTE:OPEN:OC OC3
+00:00:04.914061 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:OPEN:OC OC3 [123 us]
+00:00:04.914131 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Init OC = Open" completed with verdict 'Pass'. [646 us]
+00:00:04.914218 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Disable I2C" started.
+00:00:04.914250 ; TestStep       ; Information ; Sending SCPI command: COM:INITIALIZE:DISABLE I2C
+00:00:04.914389 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:DISABLE I2C [130 us]
+00:00:05.664873 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:STATUS? I2C [750 ms]
+00:00:05.664881 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:05.664888 ; TestStep       ; Information ; SCPI query: COM:INITIALIZE:STATUS? I2C, Answer: 0
+00:00:05.664991 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: Disable I2C" completed with verdict 'Pass'. [750 ms]
+00:00:05.665077 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: OPC To complete Setup" started.
+00:00:05.665110 ; TestStep       ; Information ; Sending SCPI command: *OPC?
+00:00:05.728858 ; InterconnectIO ; Debug       ; SCPI >> *OPC? [63.6 ms]
+00:00:05.728863 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:05.728866 ; TestStep       ; Information ; Response: 1 
+00:00:05.728987 ; TestPlan       ; Information ; "0.1 Resource Initialization \ Set 0.1: OPC To complete Setup" completed with verdict 'Pass'. [63.8 ms]
+00:00:05.729100 ; TestPlan       ; Information ; "0.1 Resource Initialization" completed with verdict 'Pass'. [3.62 s]
+00:00:05.729165 ; TestPlan       ; Information ; "1.0-1.8 System Check" started.
+00:00:05.729226 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.0: *IDN? and *TST? check" started.
+00:00:05.729260 ; TestStep       ; Information ; Sending SCPI command: *IDN?
+00:00:05.776907 ; InterconnectIO ; Debug       ; SCPI >> *IDN? [47.6 ms]
+00:00:05.776912 ; InterconnectIO ; Debug       ; SCPI << FirstTestStation,InterconnectIO,500-1000-010SN00001,1.1 
+00:00:05.776915 ; TestStep       ; Information ; Response: FirstTestStation,InterconnectIO,500-1000-010SN00001,1.1 
+00:00:05.776919 ; TestStep       ; Information ; Response contains expected string: InterconnectIO
+00:00:05.776924 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for '*IDN?'.
+00:00:05.776928 ; TestStep       ; Information ; Sending SCPI command: *TST?
+00:00:05.840865 ; InterconnectIO ; Debug       ; SCPI >> *TST? [63.8 ms]
+00:00:05.840869 ; InterconnectIO ; Debug       ; SCPI << "OK" 
+00:00:05.840877 ; TestStep       ; Information ; Response: "OK" 
+00:00:05.840881 ; TestStep       ; Information ; Response contains expected string: OK
+00:00:05.840895 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for '*TST?'.
+00:00:05.840909 ; TestStep       ; Information ; Sending SCPI command: *OPC?
+00:00:05.888875 ; InterconnectIO ; Debug       ; SCPI >> *OPC? [47.9 ms]
+00:00:05.888879 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:05.888881 ; TestStep       ; Information ; Response: 1 
+00:00:05.888886 ; TestStep       ; Information ; Sending SCPI command: *CLS
+00:00:05.889355 ; InterconnectIO ; Debug       ; SCPI >> *CLS [244 us]
+00:00:05.889474 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.0: *IDN? and *TST? check" completed with verdict 'Pass'. [160 ms]
+00:00:05.889573 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.1: Pico Slaves Disable/Enable with state check" started.
+00:00:05.889607 ; TestStep       ; Information ; Setting Pico Slaves OFF...
+00:00:05.889802 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:SLAVES OFF [174 us]
+00:00:05.989817 ; TestStep       ; Information ; Sending SCPI command: SYSTEM:SLAVES?
+00:00:06.240980 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:SLAVES? [251 ms]
+00:00:06.240993 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:06.241008 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Slaves OFF'.
+00:00:06.241012 ; TestStep       ; Information ; Setting Pico Slaves ON...
+00:00:06.242434 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:SLAVES ON [203 us]
+00:00:06.242438 ; TestStep       ; Information ; Sending SCPI command: SYSTEM:SLAVES?
+00:00:06.544856 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:SLAVES? [302 ms]
+00:00:06.544864 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:06.544873 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Slaves ON'.
+00:00:06.544971 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.1: Pico Slaves Disable/Enable with state check" completed with verdict 'Pass'. [655 ms]
+00:00:06.545057 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.2: Error LED ON with state check" started.
+00:00:06.545092 ; TestStep       ; Information ; Setting Error Red Led ON...
+00:00:06.545393 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:LED:ERROR ON [183 us]
+00:00:06.545396 ; TestStep       ; Information ; Sending SCPI command: SYSTEM:LED:ERROR?
+00:00:06.848836 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:LED:ERROR? [303 ms]
+00:00:06.848843 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:06.848854 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Error Led ON'.
+00:00:06.848961 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.2: Error LED ON with state check" completed with verdict 'Pass'. [303 ms]
+00:00:06.849036 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.3: Error LED OFF with state check" started.
+00:00:06.849065 ; TestStep       ; Information ; Setting Error Red Led OFF...
+00:00:06.849243 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:LED:ERROR OFF [143 us]
+00:00:06.849245 ; TestStep       ; Information ; Sending SCPI command: SYSTEM:LED:ERROR?
+00:00:07.154146 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:LED:ERROR? [304 ms]
+00:00:07.154156 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:07.154166 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Error Led OFF'.
+00:00:07.154287 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.3: Error LED OFF with state check" completed with verdict 'Pass'. [305 ms]
+00:00:07.154417 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.4 Read Full Configuration" started.
+00:00:07.154448 ; TestStep       ; Information ; Sending SCPI command: CFG:READ:EEPROM:FULL?
+00:00:07.429883 ; InterconnectIO ; Debug       ; SCPI >> CFG:READ:EEPROM:FULL? [275 ms]
+00:00:07.429893 ; InterconnectIO ; Debug       ; SCPI << CHECK = #  ,PARTNUMBER = 500-1010  ,SERIALNUMBER = 00001  ,MOD_OPTION = DAC,PWR  ,COM_SER_SPEED = 115200  ,COM_SER_ECHO = 0  ,PICO_SLAVES_RUN = 0  ,TESTBOARD_NUM = 500-1010  ,PARAMETER1 = NOT_DEFINED1  ,PARAMETER2 = NOT_DEFINED2  ,PARAMETER3 = NOT_DEFINED3  ,PARAMETER4 = NOT_DEFINED4  ,PARAMETER5 = NOT_DEFINED5  ,TEST = TEST   
+00:00:07.429901 ; TestStep       ; Information ; Actual Configuration: CHECK = #  ,PARTNUMBER = 500-1010  ,SERIALNUMBER = 00001  ,MOD_OPTION = DAC,PWR  ,COM_SER_SPEED = 115200  ,COM_SER_ECHO = 0  ,PICO_SLAVES_RUN = 0  ,TESTBOARD_NUM = 500-1010  ,PARAMETER1 = NOT_DEFINED1  ,PARAMETER2 = NOT_DEFINED2  ,PARAMETER3 = NOT_DEFINED3  ,PARAMETER4 = NOT_DEFINED4  ,PARAMETER5 = NOT_DEFINED5  ,TEST = TEST
+00:00:07.429982 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.4 Read Full Configuration" completed with verdict 'Pass'. [275 ms]
+00:00:07.430098 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.5 Check PARTNUMBER Parameter" started.
+00:00:07.430140 ; TestStep       ; Information ; Selected Parameter: PARTNUMBER
+00:00:07.430141 ; TestStep       ; Information ; Sending SCPI command: CFG:READ:EEPROM:STR? PARTNUMBER
+00:00:07.589872 ; InterconnectIO ; Debug       ; SCPI >> CFG:READ:EEPROM:STR? PARTNUMBER [159 ms]
+00:00:07.589876 ; InterconnectIO ; Debug       ; SCPI << 500-1010 
+00:00:07.589890 ; TestStep       ; Information ; Value Read: 500-1010
+00:00:07.589902 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'PARTNUMBER'.
+00:00:07.590030 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.5 Check PARTNUMBER Parameter" completed with verdict 'Pass'. [159 ms]
+00:00:07.590152 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Set 1.6 Write Configuration Parameter" started.
+00:00:07.590191 ; TestStep       ; Information ; Selected Parameter: TEST, Value: CFGTEST
+00:00:07.590193 ; TestStep       ; Information ; Sending SCPI command: CFG:WRITE:EEPROM:STR TEST ,CFGTEST
+00:00:07.590455 ; InterconnectIO ; Debug       ; SCPI >> CFG:WRITE:EEPROM:STR TEST ,CFGTEST [220 us]
+00:00:07.590546 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Set 1.6 Write Configuration Parameter" completed with verdict 'Pass'. [346 us]
+00:00:07.590610 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.7 Read Configuration Parameter" started.
+00:00:07.590640 ; TestStep       ; Information ; Selected Parameter: TEST
+00:00:07.590650 ; TestStep       ; Information ; Sending SCPI command: CFG:READ:EEPROM:STR? TEST
+00:00:07.957874 ; InterconnectIO ; Debug       ; SCPI >> CFG:READ:EEPROM:STR? TEST [367 ms]
+00:00:07.957886 ; InterconnectIO ; Debug       ; SCPI << CFGTEST 
+00:00:07.957895 ; TestStep       ; Information ; Value Read: CFGTEST
+00:00:07.957919 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'TEST'.
+00:00:07.958047 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Test 1.7 Read Configuration Parameter" completed with verdict 'Pass'. [367 ms]
+00:00:07.958150 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Set 1.8 Set Default Configuration Parameter" started.
+00:00:07.958192 ; TestStep       ; Information ; Selected Parameter: TEST, Value: TEST
+00:00:07.958194 ; TestStep       ; Information ; Sending SCPI command: CFG:WRITE:EEPROM:STR TEST ,TEST
+00:00:07.958522 ; InterconnectIO ; Debug       ; SCPI >> CFG:WRITE:EEPROM:STR TEST ,TEST [216 us]
+00:00:07.958571 ; TestPlan       ; Information ; "1.0-1.8 System Check \ Set 1.8 Set Default Configuration Parameter" completed with verdict 'Pass'. [395 us]
+00:00:07.958628 ; TestPlan       ; Information ; "1.0-1.8 System Check" completed with verdict 'Pass'. [2.22 s]
+00:00:07.958660 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back" started.
+00:00:07.958747 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.0: Direction Port 0: Output, Port 1: Output" started.
+00:00:07.958779 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:DIRECTION:PORT0 255
+00:00:07.958962 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:DIRECTION:PORT0 255 [170 us]
+00:00:07.958969 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:DIRECTION:PORT1 255
+00:00:07.959194 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:DIRECTION:PORT1 255 [206 us]
+00:00:07.959269 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.0: Direction Port 0: Output, Port 1: Output" completed with verdict 'Pass'. [467 us]
+00:00:07.959334 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.0: Port 0 = 0x55(85) write/read-back" started.
+00:00:07.959360 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:OUT:PORT0 85
+00:00:07.959497 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:OUT:PORT0 85 [128 us]
+00:00:08.789875 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:IN:PORT0? [830 ms]
+00:00:08.789886 ; InterconnectIO ; Debug       ; SCPI << 85 
+00:00:08.789895 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:IN:PORT0?, Answer: 85
+00:00:08.789903 ; TestStep       ; Information ; Port0 Input value match as 85
+00:00:08.789907 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Port0 Data'.
+00:00:08.790139 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.0: Port 0 = 0x55(85) write/read-back" completed with verdict 'Pass'. [830 ms]
+00:00:08.790313 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.1: Port 0 = 0xAA(170) write/read-back" started.
+00:00:08.790357 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:OUT:PORT0 170
+00:00:08.790823 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:OUT:PORT0 170 [213 us]
+00:00:09.093854 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:IN:PORT0? [303 ms]
+00:00:09.093862 ; InterconnectIO ; Debug       ; SCPI << 170 
+00:00:09.093868 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:IN:PORT0?, Answer: 170
+00:00:09.093874 ; TestStep       ; Information ; Port0 Input value match as 170
+00:00:09.093876 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Port0 Data'.
+00:00:09.094029 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.1: Port 0 = 0xAA(170) write/read-back" completed with verdict 'Pass'. [303 ms]
+00:00:09.094121 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.2: Port 0 = 0xFF(255) write/read-back" started.
+00:00:09.094147 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:OUT:PORT0 255
+00:00:09.094331 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:OUT:PORT0 255 [149 us]
+00:00:09.397831 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:IN:PORT0? [303 ms]
+00:00:09.397839 ; InterconnectIO ; Debug       ; SCPI << 255 
+00:00:09.397846 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:IN:PORT0?, Answer: 255
+00:00:09.397850 ; TestStep       ; Information ; Port0 Input value match as 255
+00:00:09.397853 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Port0 Data'.
+00:00:09.398010 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.2: Port 0 = 0xFF(255) write/read-back" completed with verdict 'Pass'. [303 ms]
+00:00:09.398116 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.3: Port 0 = 0x00(0) write/read-back" started.
+00:00:09.404440 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:OUT:PORT0 0
+00:00:09.404727 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:OUT:PORT0 0 [231 us]
+00:00:09.704881 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:IN:PORT0? [300 ms]
+00:00:09.704891 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:09.704901 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:IN:PORT0?, Answer: 0
+00:00:09.704908 ; TestStep       ; Information ; Port0 Input value match as 0
+00:00:09.704911 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Port0 Data'.
+00:00:09.705060 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.3: Port 0 = 0x00(0) write/read-back" completed with verdict 'Pass'. [306 ms]
+00:00:09.705153 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.4: Port 1 = 0x55(85) write/read-back" started.
+00:00:09.705185 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:OUT:PORT1 85
+00:00:09.705414 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:OUT:PORT1 85 [195 us]
+00:00:10.005837 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:IN:PORT1? [300 ms]
+00:00:10.005844 ; InterconnectIO ; Debug       ; SCPI << 85 
+00:00:10.005849 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:IN:PORT1?, Answer: 85
+00:00:10.005854 ; TestStep       ; Information ; Port1 Input value match as 85
+00:00:10.005857 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Port1 Data'.
+00:00:10.005980 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.4: Port 1 = 0x55(85) write/read-back" completed with verdict 'Pass'. [300 ms]
+00:00:10.006069 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.5: Port 1 = 0xAA(170) write/read-back" started.
+00:00:10.006098 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:OUT:PORT1 170
+00:00:10.006356 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:OUT:PORT1 170 [175 us]
+00:00:10.309884 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:IN:PORT1? [303 ms]
+00:00:10.309896 ; InterconnectIO ; Debug       ; SCPI << 170 
+00:00:10.309904 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:IN:PORT1?, Answer: 170
+00:00:10.309912 ; TestStep       ; Information ; Port1 Input value match as 170
+00:00:10.309916 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Port1 Data'.
+00:00:10.310138 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.5: Port 1 = 0xAA(170) write/read-back" completed with verdict 'Pass'. [303 ms]
+00:00:10.310364 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.6: Port 1 = 0xFF(255) write/read-back" started.
+00:00:10.310402 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:OUT:PORT1 255
+00:00:10.310728 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:OUT:PORT1 255 [281 us]
+00:00:10.613842 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:IN:PORT1? [303 ms]
+00:00:10.613850 ; InterconnectIO ; Debug       ; SCPI << 255 
+00:00:10.613856 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:IN:PORT1?, Answer: 255
+00:00:10.613869 ; TestStep       ; Information ; Port1 Input value match as 255
+00:00:10.613873 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Port1 Data'.
+00:00:10.614030 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.6: Port 1 = 0xFF(255) write/read-back" completed with verdict 'Pass'. [303 ms]
+00:00:10.614142 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.7: Port 1 = 0x00(0) write/read-back" started.
+00:00:10.614178 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:OUT:PORT1 0
+00:00:10.614430 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:OUT:PORT1 0 [200 us]
+00:00:10.917816 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:IN:PORT1? [303 ms]
+00:00:10.917824 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:10.917830 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:IN:PORT1?, Answer: 0
+00:00:10.917835 ; TestStep       ; Information ; Port1 Input value match as 0
+00:00:10.917838 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Port1 Data'.
+00:00:10.917955 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.7: Port 1 = 0x00(0) write/read-back" completed with verdict 'Pass'. [303 ms]
+00:00:10.918043 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.8: Port 1 = 0" started.
+00:00:10.918072 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:OUT:PORT1 0
+00:00:10.918345 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:OUT:PORT1 0 [195 us]
+00:00:10.918461 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.8: Port 1 = 0" completed with verdict 'Pass'. [342 us]
+00:00:10.918539 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.8: Direction Port 0: Output, Port 1: Input" started.
+00:00:10.918569 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:DIRECTION:PORT0 255
+00:00:10.918741 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:DIRECTION:PORT0 255 [153 us]
+00:00:10.918743 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:DIRECTION:PORT1 0
+00:00:10.918848 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:DIRECTION:PORT1 0 [100 us]
+00:00:10.918900 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.8: Direction Port 0: Output, Port 1: Input" completed with verdict 'Pass'. [324 us]
+00:00:10.918949 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.8: Port 0 = 0" started.
+00:00:10.918974 ; TestStep       ; Information ; Sending SCPI command: DIGITAL:OUT:PORT0 0
+00:00:10.919086 ; InterconnectIO ; Debug       ; SCPI >> DIGITAL:OUT:PORT0 0 [106 us]
+00:00:10.919135 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.8: Port 0 = 0" completed with verdict 'Pass'. [149 us]
+00:00:10.919176 ; TestPlan       ; Information ; "2.0-2.7 Digital Port 0 and Port 1 Read-back" completed with verdict 'Pass'. [2.96 s]
+00:00:10.919204 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back" started.
+00:00:10.919259 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back \ Test 3.0: GPIO direction read-back (M1IO0..FLAG output, CTRL input)" started.
+00:00:10.919284 ; TestStep       ; Information ; Sending SCPI command for M1IO0: GPIO:DIRECTION:DEVICE0:GP0 1
+00:00:10.919407 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE0:GP0 1 [116 us]
+00:00:11.835445 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE0:GP0? [916 ms]
+00:00:11.835458 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:11.835470 ; TestStep       ; Information ; SCPI query for M1IO0: GPIO:DIRECTION:DEVICE0:GP0?, Answer: 1
+00:00:11.835481 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'M1IO0 Direction'.
+00:00:11.835485 ; TestStep       ; Information ; Sending SCPI command for M1IO1: GPIO:DIRECTION:DEVICE0:GP1 1
+00:00:11.835824 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE0:GP1 1 [252 us]
+00:00:12.133819 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE0:GP1? [297 ms]
+00:00:12.133825 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:12.133833 ; TestStep       ; Information ; SCPI query for M1IO1: GPIO:DIRECTION:DEVICE0:GP1?, Answer: 1
+00:00:12.133839 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'M1IO1 Direction'.
+00:00:12.133842 ; TestStep       ; Information ; Sending SCPI command for S1IO8: GPIO:DIRECTION:DEVICE1:GP8 1
+00:00:12.134235 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE1:GP8 1 [176 us]
+00:00:12.437836 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE1:GP8? [303 ms]
+00:00:12.437844 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:12.437856 ; TestStep       ; Information ; SCPI query for S1IO8: GPIO:DIRECTION:DEVICE1:GP8?, Answer: 1
+00:00:12.437863 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'S1IO8 Direction'.
+00:00:12.437868 ; TestStep       ; Information ; Sending SCPI command for S1IO9: GPIO:DIRECTION:DEVICE1:GP9 1
+00:00:12.438148 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE1:GP9 1 [213 us]
+00:00:12.741869 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE1:GP9? [303 ms]
+00:00:12.741880 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:12.741891 ; TestStep       ; Information ; SCPI query for S1IO9: GPIO:DIRECTION:DEVICE1:GP9?, Answer: 1
+00:00:12.741899 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'S1IO9 Direction'.
+00:00:12.741904 ; TestStep       ; Information ; Sending SCPI command for FLAG: GPIO:DIRECTION:DEVICE1:GP18 1
+00:00:12.742212 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE1:GP18 1 [216 us]
+00:00:13.045843 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE1:GP18? [303 ms]
+00:00:13.045854 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:13.045866 ; TestStep       ; Information ; SCPI query for FLAG: GPIO:DIRECTION:DEVICE1:GP18?, Answer: 1
+00:00:13.045874 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'FLAG Direction'.
+00:00:13.045878 ; TestStep       ; Information ; Sending SCPI command for CTRL: GPIO:DIRECTION:DEVICE1:GP19 0
+00:00:13.046505 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE1:GP19 0 [208 us]
+00:00:13.349849 ; InterconnectIO ; Debug       ; SCPI >> GPIO:DIRECTION:DEVICE1:GP19? [303 ms]
+00:00:13.349861 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:13.349873 ; TestStep       ; Information ; SCPI query for CTRL: GPIO:DIRECTION:DEVICE1:GP19?, Answer: 0
+00:00:13.349883 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'CTRL Direction'.
+00:00:13.350081 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back \ Test 3.0: GPIO direction read-back (M1IO0..FLAG output, CTRL input)" completed with verdict 'Pass'. [2.43 s]
+00:00:13.350218 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back \ Test 3.1: GPIO all High write/read-back" started.
+00:00:13.350261 ; TestStep       ; Information ; Sending SCPI command for M1IO0: GPIO:OUT:DEVICE0:GP0 1
+00:00:13.350503 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE0:GP0 1 [197 us]
+00:00:13.653844 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE0:GP0? [303 ms]
+00:00:13.653854 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:13.653864 ; TestStep       ; Information ; SCPI query for M1IO0: GPIO:IN:DEVICE0:GP0?, Answer: 1
+00:00:13.653872 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'M1IO0 Bit0 Data'.
+00:00:13.653875 ; TestStep       ; Information ; Sending SCPI command for M1IO1: GPIO:OUT:DEVICE0:GP1 1
+00:00:13.654090 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE0:GP1 1 [171 us]
+00:00:13.957824 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE0:GP1? [303 ms]
+00:00:13.957830 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:13.957839 ; TestStep       ; Information ; SCPI query for M1IO1: GPIO:IN:DEVICE0:GP1?, Answer: 1
+00:00:13.957845 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'M1IO1 Bit1 Data'.
+00:00:13.957848 ; TestStep       ; Information ; Sending SCPI command for S1IO8: GPIO:OUT:DEVICE1:GP8 1
+00:00:13.958082 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP8 1 [170 us]
+00:00:14.261847 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE1:GP8? [303 ms]
+00:00:14.261855 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:14.261863 ; TestStep       ; Information ; SCPI query for S1IO8: GPIO:IN:DEVICE1:GP8?, Answer: 1
+00:00:14.261870 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'S1IO8 Bit8 Data'.
+00:00:14.261874 ; TestStep       ; Information ; Sending SCPI command for S1IO9: GPIO:OUT:DEVICE1:GP9 1
+00:00:14.262424 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP9 1 [288 us]
+00:00:14.565856 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE1:GP9? [303 ms]
+00:00:14.565866 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:14.565876 ; TestStep       ; Information ; SCPI query for S1IO9: GPIO:IN:DEVICE1:GP9?, Answer: 1
+00:00:14.565884 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'S1IO9 Bit9 Data'.
+00:00:14.565888 ; TestStep       ; Information ; Sending SCPI command for FLAG: GPIO:OUT:DEVICE1:GP18 1
+00:00:14.566329 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP18 1 [195 us]
+00:00:14.869847 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE1:GP18? [303 ms]
+00:00:14.869856 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:14.869864 ; TestStep       ; Information ; SCPI query for FLAG: GPIO:IN:DEVICE1:GP18?, Answer: 1
+00:00:14.869871 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'FLAG Bit18 Data'.
+00:00:14.870002 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back \ Test 3.1: GPIO all High write/read-back" completed with verdict 'Pass'. [1.52 s]
+00:00:14.870099 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back \ Test 3.2: GPIO all Low write/read-back" started.
+00:00:14.870158 ; TestStep       ; Information ; Sending SCPI command for M1IO0: GPIO:OUT:DEVICE0:GP0 0
+00:00:14.870556 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE0:GP0 0 [201 us]
+00:00:15.173837 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE0:GP0? [303 ms]
+00:00:15.173844 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:15.173851 ; TestStep       ; Information ; SCPI query for M1IO0: GPIO:IN:DEVICE0:GP0?, Answer: 0
+00:00:15.173861 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'M1IO0 Bit0 Data'.
+00:00:15.173864 ; TestStep       ; Information ; Sending SCPI command for M1IO1: GPIO:OUT:DEVICE0:GP1 0
+00:00:15.174103 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE0:GP1 0 [173 us]
+00:00:15.478095 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE0:GP1? [303 ms]
+00:00:15.478103 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:15.478112 ; TestStep       ; Information ; SCPI query for M1IO1: GPIO:IN:DEVICE0:GP1?, Answer: 0
+00:00:15.478119 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'M1IO1 Bit1 Data'.
+00:00:15.478122 ; TestStep       ; Information ; Sending SCPI command for S1IO8: GPIO:OUT:DEVICE1:GP8 0
+00:00:15.478342 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP8 0 [185 us]
+00:00:15.781808 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE1:GP8? [303 ms]
+00:00:15.781819 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:15.781828 ; TestStep       ; Information ; SCPI query for S1IO8: GPIO:IN:DEVICE1:GP8?, Answer: 0
+00:00:15.781835 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'S1IO8 Bit8 Data'.
+00:00:15.781839 ; TestStep       ; Information ; Sending SCPI command for S1IO9: GPIO:OUT:DEVICE1:GP9 0
+00:00:15.782205 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP9 0 [220 us]
+00:00:16.085827 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE1:GP9? [303 ms]
+00:00:16.085835 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:16.085844 ; TestStep       ; Information ; SCPI query for S1IO9: GPIO:IN:DEVICE1:GP9?, Answer: 0
+00:00:16.085851 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'S1IO9 Bit9 Data'.
+00:00:16.085855 ; TestStep       ; Information ; Sending SCPI command for FLAG: GPIO:OUT:DEVICE1:GP18 0
+00:00:16.086101 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP18 0 [191 us]
+00:00:16.411910 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE1:GP18? [325 ms]
+00:00:16.411919 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:16.411931 ; TestStep       ; Information ; SCPI query for FLAG: GPIO:IN:DEVICE1:GP18?, Answer: 0
+00:00:16.411941 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'FLAG Bit18 Data'.
+00:00:16.412130 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back \ Test 3.2: GPIO all Low write/read-back" completed with verdict 'Pass'. [1.54 s]
+00:00:16.412235 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back \ Test 3.3: GPIO M1IO0/S1IO8/FLAG High, M1IO1/S1IO9 Low write/read-back" started.
+00:00:16.412277 ; TestStep       ; Information ; Sending SCPI command for M1IO0: GPIO:OUT:DEVICE0:GP0 1
+00:00:16.412557 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE0:GP0 1 [231 us]
+00:00:16.693806 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE0:GP0? [281 ms]
+00:00:16.693815 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:16.693822 ; TestStep       ; Information ; SCPI query for M1IO0: GPIO:IN:DEVICE0:GP0?, Answer: 1
+00:00:16.693828 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'M1IO0 Bit0 Data'.
+00:00:16.693831 ; TestStep       ; Information ; Sending SCPI command for M1IO1: GPIO:OUT:DEVICE0:GP1 0
+00:00:16.694068 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE0:GP1 0 [175 us]
+00:00:16.997805 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE0:GP1? [303 ms]
+00:00:16.997813 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:16.997821 ; TestStep       ; Information ; SCPI query for M1IO1: GPIO:IN:DEVICE0:GP1?, Answer: 0
+00:00:16.997828 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'M1IO1 Bit1 Data'.
+00:00:16.997832 ; TestStep       ; Information ; Sending SCPI command for S1IO8: GPIO:OUT:DEVICE1:GP8 1
+00:00:16.998095 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP8 1 [193 us]
+00:00:17.317836 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE1:GP8? [319 ms]
+00:00:17.317844 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:17.317852 ; TestStep       ; Information ; SCPI query for S1IO8: GPIO:IN:DEVICE1:GP8?, Answer: 1
+00:00:17.317859 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'S1IO8 Bit8 Data'.
+00:00:17.317863 ; TestStep       ; Information ; Sending SCPI command for S1IO9: GPIO:OUT:DEVICE1:GP9 0
+00:00:17.318162 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP9 0 [202 us]
+00:00:17.621809 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE1:GP9? [303 ms]
+00:00:17.621818 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:17.621827 ; TestStep       ; Information ; SCPI query for S1IO9: GPIO:IN:DEVICE1:GP9?, Answer: 0
+00:00:17.621835 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'S1IO9 Bit9 Data'.
+00:00:17.621839 ; TestStep       ; Information ; Sending SCPI command for FLAG: GPIO:OUT:DEVICE1:GP18 1
+00:00:17.622470 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP18 1 [193 us]
+00:00:17.925812 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE1:GP18? [303 ms]
+00:00:17.925822 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:17.925834 ; TestStep       ; Information ; SCPI query for FLAG: GPIO:IN:DEVICE1:GP18?, Answer: 1
+00:00:17.925841 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'FLAG Bit18 Data'.
+00:00:17.925985 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back \ Test 3.3: GPIO M1IO0/S1IO8/FLAG High, M1IO1/S1IO9 Low write/read-back" completed with verdict 'Pass'. [1.51 s]
+00:00:17.926083 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back \ Test 3.4: GPIO M1IO1/S1IO9 High, M1IO0/S1IO8/FLAG Low write/read-back" started.
+00:00:17.926123 ; TestStep       ; Information ; Sending SCPI command for M1IO0: GPIO:OUT:DEVICE0:GP0 0
+00:00:17.926405 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE0:GP0 0 [199 us]
+00:00:18.229839 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE0:GP0? [303 ms]
+00:00:18.229849 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:18.229863 ; TestStep       ; Information ; SCPI query for M1IO0: GPIO:IN:DEVICE0:GP0?, Answer: 0
+00:00:18.229873 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'M1IO0 Bit0 Data'.
+00:00:18.229877 ; TestStep       ; Information ; Sending SCPI command for M1IO1: GPIO:OUT:DEVICE0:GP1 1
+00:00:18.230379 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE0:GP1 1 [303 us]
+00:00:18.533845 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE0:GP1? [303 ms]
+00:00:18.533857 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:18.533867 ; TestStep       ; Information ; SCPI query for M1IO1: GPIO:IN:DEVICE0:GP1?, Answer: 1
+00:00:18.533875 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'M1IO1 Bit1 Data'.
+00:00:18.533879 ; TestStep       ; Information ; Sending SCPI command for S1IO8: GPIO:OUT:DEVICE1:GP8 0
+00:00:18.534181 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP8 0 [222 us]
+00:00:18.837827 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE1:GP8? [303 ms]
+00:00:18.837836 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:18.837848 ; TestStep       ; Information ; SCPI query for S1IO8: GPIO:IN:DEVICE1:GP8?, Answer: 0
+00:00:18.837856 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'S1IO8 Bit8 Data'.
+00:00:18.837859 ; TestStep       ; Information ; Sending SCPI command for S1IO9: GPIO:OUT:DEVICE1:GP9 1
+00:00:18.838481 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP9 1 [227 us]
+00:00:19.141814 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE1:GP9? [303 ms]
+00:00:19.141822 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:19.141831 ; TestStep       ; Information ; SCPI query for S1IO9: GPIO:IN:DEVICE1:GP9?, Answer: 1
+00:00:19.141838 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'S1IO9 Bit9 Data'.
+00:00:19.141842 ; TestStep       ; Information ; Sending SCPI command for FLAG: GPIO:OUT:DEVICE1:GP18 0
+00:00:19.142287 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP18 0 [210 us]
+00:00:19.445810 ; InterconnectIO ; Debug       ; SCPI >> GPIO:IN:DEVICE1:GP18? [303 ms]
+00:00:19.445818 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:19.445826 ; TestStep       ; Information ; SCPI query for FLAG: GPIO:IN:DEVICE1:GP18?, Answer: 0
+00:00:19.445832 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'FLAG Bit18 Data'.
+00:00:19.445973 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back \ Test 3.4: GPIO M1IO1/S1IO9 High, M1IO0/S1IO8/FLAG Low write/read-back" completed with verdict 'Pass'. [1.52 s]
+00:00:19.446065 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back \ Set 3.5: Set GPIO = 0" started.
+00:00:19.446102 ; TestStep       ; Information ; Sending SCPI command for M1IO0: GPIO:OUT:DEVICE0:GP0 0
+00:00:19.446343 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE0:GP0 0 [175 us]
+00:00:19.446349 ; TestStep       ; Information ; Sending SCPI command for M1IO1: GPIO:OUT:DEVICE0:GP1 0
+00:00:19.446511 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE0:GP1 0 [143 us]
+00:00:19.446512 ; TestStep       ; Information ; Sending SCPI command for S1IO8: GPIO:OUT:DEVICE1:GP8 0
+00:00:19.446665 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP8 0 [147 us]
+00:00:19.446667 ; TestStep       ; Information ; Sending SCPI command for S1IO9: GPIO:OUT:DEVICE1:GP9 0
+00:00:19.446770 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP9 0 [97.1 us]
+00:00:19.446772 ; TestStep       ; Information ; Sending SCPI command for FLAG: GPIO:OUT:DEVICE1:GP18 0
+00:00:19.446874 ; InterconnectIO ; Debug       ; SCPI >> GPIO:OUT:DEVICE1:GP18 0 [96.6 us]
+00:00:19.446981 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back \ Set 3.5: Set GPIO = 0" completed with verdict 'Pass'. [846 us]
+00:00:19.447033 ; TestPlan       ; Information ; "3.0-3.4 GPIO Read-back" completed with verdict 'Pass'. [8.52 s]
+00:00:19.447072 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification" started.
+00:00:19.447142 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.0: Close BK1-CH0, BK2-CH1, BK3-CH2, BK4-CH3 (verify route)" started.
+00:00:19.447170 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:EXCLUSIVE (@100,201,302,403)
+00:00:19.447301 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:EXCLUSIVE (@100,201,302,403) [125 us]
+00:00:20.517849 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CHANNEL:STATE? (@100,201,302,403) [1.07 s]
+00:00:20.517862 ; InterconnectIO ; Debug       ; SCPI << 1,1,1,1 
+00:00:20.517869 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CHANNEL:STATE? (@100,201,302,403), Answer: 1,1,1,1
+00:00:20.517888 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 100 State'.
+00:00:20.517890 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 201 State'.
+00:00:20.517890 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 302 State'.
+00:00:20.517891 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 403 State'.
+00:00:20.518004 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.0: Close BK1-CH0, BK2-CH1, BK3-CH2, BK4-CH3 (verify route)" completed with verdict 'Pass'. [1.07 s]
+00:00:20.518107 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.1: Close BK1-CH1, BK2-CH2, BK3-CH3, BK4-CH4 (verify route)" started.
+00:00:20.518150 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:EXCLUSIVE (@101,202,303,404)
+00:00:20.518485 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:EXCLUSIVE (@101,202,303,404) [230 us]
+00:00:20.837806 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CHANNEL:STATE? (@101,202,303,404) [319 ms]
+00:00:20.837820 ; InterconnectIO ; Debug       ; SCPI << 1,1,1,1 
+00:00:20.837829 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CHANNEL:STATE? (@101,202,303,404), Answer: 1,1,1,1
+00:00:20.837843 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 101 State'.
+00:00:20.837854 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 202 State'.
+00:00:20.837855 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 303 State'.
+00:00:20.837856 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 404 State'.
+00:00:20.838018 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.1: Close BK1-CH1, BK2-CH2, BK3-CH3, BK4-CH4 (verify route)" completed with verdict 'Pass'. [319 ms]
+00:00:20.838129 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.2: Close BK1-CH2, BK2-CH3, BK3-CH4, BK4-CH5 (verify route)" started.
+00:00:20.838176 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:EXCLUSIVE (@102,203,304,405)
+00:00:20.839152 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:EXCLUSIVE (@102,203,304,405) [203 us]
+00:00:21.157827 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CHANNEL:STATE? (@102,203,304,405) [318 ms]
+00:00:21.157836 ; InterconnectIO ; Debug       ; SCPI << 1,1,1,1 
+00:00:21.157843 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CHANNEL:STATE? (@102,203,304,405), Answer: 1,1,1,1
+00:00:21.157854 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 102 State'.
+00:00:21.157855 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 203 State'.
+00:00:21.157856 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 304 State'.
+00:00:21.157857 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 405 State'.
+00:00:21.157995 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.2: Close BK1-CH2, BK2-CH3, BK3-CH4, BK4-CH5 (verify route)" completed with verdict 'Pass'. [319 ms]
+00:00:21.158069 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.3: Close BK1-CH3, BK2-CH4, BK3-CH5, BK4-CH6 (verify route)" started.
+00:00:21.158105 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:EXCLUSIVE (@103,204,305,406)
+00:00:21.158451 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:EXCLUSIVE (@103,204,305,406) [200 us]
+00:00:21.477792 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CHANNEL:STATE? (@103,204,305,406) [319 ms]
+00:00:21.477800 ; InterconnectIO ; Debug       ; SCPI << 1,1,1,1 
+00:00:21.477807 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CHANNEL:STATE? (@103,204,305,406), Answer: 1,1,1,1
+00:00:21.477818 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 103 State'.
+00:00:21.477820 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 204 State'.
+00:00:21.477820 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 305 State'.
+00:00:21.477821 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 406 State'.
+00:00:21.477934 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.3: Close BK1-CH3, BK2-CH4, BK3-CH5, BK4-CH6 (verify route)" completed with verdict 'Pass'. [319 ms]
+00:00:21.478017 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.4: Close BK1-CH4, BK2-CH5, BK3-CH6, BK4-CH7 (verify route)" started.
+00:00:21.478055 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:EXCLUSIVE (@104,205,306,407)
+00:00:21.478585 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:EXCLUSIVE (@104,205,306,407) [211 us]
+00:00:21.797821 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CHANNEL:STATE? (@104,205,306,407) [319 ms]
+00:00:21.797828 ; InterconnectIO ; Debug       ; SCPI << 1,1,1,1 
+00:00:21.797834 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CHANNEL:STATE? (@104,205,306,407), Answer: 1,1,1,1
+00:00:21.797843 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 104 State'.
+00:00:21.797844 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 205 State'.
+00:00:21.797845 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 306 State'.
+00:00:21.797845 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 407 State'.
+00:00:21.797943 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.4: Close BK1-CH4, BK2-CH5, BK3-CH6, BK4-CH7 (verify route)" completed with verdict 'Pass'. [319 ms]
+00:00:21.798028 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.5: Close BK1-CH5, BK2-CH6, BK3-CH7, BK4-CH8 (verify route)" started.
+00:00:21.798064 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:EXCLUSIVE (@105,206,307,408)
+00:00:21.798314 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:EXCLUSIVE (@105,206,307,408) [193 us]
+00:00:22.117806 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CHANNEL:STATE? (@105,206,307,408) [319 ms]
+00:00:22.117814 ; InterconnectIO ; Debug       ; SCPI << 1,1,1,1 
+00:00:22.117823 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CHANNEL:STATE? (@105,206,307,408), Answer: 1,1,1,1
+00:00:22.117832 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 105 State'.
+00:00:22.117833 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 206 State'.
+00:00:22.117834 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 307 State'.
+00:00:22.117834 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 408 State'.
+00:00:22.117927 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.5: Close BK1-CH5, BK2-CH6, BK3-CH7, BK4-CH8 (verify route)" completed with verdict 'Pass'. [319 ms]
+00:00:22.118011 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.6: Close BK1-CH6, BK2-CH7, BK3-CH8, BK4-CH0 (verify route)" started.
+00:00:22.118055 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:EXCLUSIVE (@106,207,308,400)
+00:00:22.118351 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:EXCLUSIVE (@106,207,308,400) [203 us]
+00:00:22.437821 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CHANNEL:STATE? (@106,207,308,400) [319 ms]
+00:00:22.437833 ; InterconnectIO ; Debug       ; SCPI << 1,1,1,1 
+00:00:22.437841 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CHANNEL:STATE? (@106,207,308,400), Answer: 1,1,1,1
+00:00:22.437854 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 106 State'.
+00:00:22.437855 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 207 State'.
+00:00:22.437856 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 308 State'.
+00:00:22.437857 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 400 State'.
+00:00:22.437992 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.6: Close BK1-CH6, BK2-CH7, BK3-CH8, BK4-CH0 (verify route)" completed with verdict 'Pass'. [319 ms]
+00:00:22.438082 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.7: Close BK1-CH7, BK2-CH8, BK3-CH0, BK4-CH1 (verify route)" started.
+00:00:22.438120 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:EXCLUSIVE (@107,208,300,401)
+00:00:22.438491 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:EXCLUSIVE (@107,208,300,401) [209 us]
+00:00:22.757820 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CHANNEL:STATE? (@107,208,300,401) [319 ms]
+00:00:22.757830 ; InterconnectIO ; Debug       ; SCPI << 1,1,1,1 
+00:00:22.757837 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CHANNEL:STATE? (@107,208,300,401), Answer: 1,1,1,1
+00:00:22.757849 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 107 State'.
+00:00:22.757857 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 208 State'.
+00:00:22.757858 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 300 State'.
+00:00:22.757858 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 401 State'.
+00:00:22.758010 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.7: Close BK1-CH7, BK2-CH8, BK3-CH0, BK4-CH1 (verify route)" completed with verdict 'Pass'. [319 ms]
+00:00:22.758118 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.8: Close BK1-CH8, BK2-CH0, BK3-CH1, BK4-CH2 (verify route)" started.
+00:00:22.758166 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:EXCLUSIVE (@108,200,301,402)
+00:00:22.758402 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:EXCLUSIVE (@108,200,301,402) [197 us]
+00:00:23.077799 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CHANNEL:STATE? (@108,200,301,402) [319 ms]
+00:00:23.077812 ; InterconnectIO ; Debug       ; SCPI << 1,1,1,1 
+00:00:23.077821 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CHANNEL:STATE? (@108,200,301,402), Answer: 1,1,1,1
+00:00:23.077834 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 108 State'.
+00:00:23.077836 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 200 State'.
+00:00:23.077836 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 301 State'.
+00:00:23.077837 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Relay 402 State'.
+00:00:23.077983 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.8: Close BK1-CH8, BK2-CH0, BK3-CH1, BK4-CH2 (verify route)" completed with verdict 'Pass'. [319 ms]
+00:00:23.078172 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.9: Open all banks (verify route)" started.
+00:00:23.078237 ; TestStep       ; Information ; Sending SCPI command: ROUTE:OPEN:ALL BANK1,BANK2,BANK3,BANK4
+00:00:23.078671 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:OPEN:ALL BANK1,BANK2,BANK3,BANK4 [251 us]
+00:00:23.397786 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:BANK:STATE? BANK1 [319 ms]
+00:00:23.397792 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:23.397797 ; TestStep       ; Information ; Sending SCPI command: ROUTE:BANK:STATE? BANK1, Answer: 0
+00:00:23.397802 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'BANK1 State'.
+00:00:23.541800 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:BANK:STATE? BANK2 [143 ms]
+00:00:23.541805 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:23.541812 ; TestStep       ; Information ; Sending SCPI command: ROUTE:BANK:STATE? BANK2, Answer: 0
+00:00:23.541817 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'BANK2 State'.
+00:00:23.701785 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:BANK:STATE? BANK3 [159 ms]
+00:00:23.701792 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:23.701799 ; TestStep       ; Information ; Sending SCPI command: ROUTE:BANK:STATE? BANK3, Answer: 0
+00:00:23.701804 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'BANK3 State'.
+00:00:23.845791 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:BANK:STATE? BANK4 [143 ms]
+00:00:23.845794 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:23.845802 ; TestStep       ; Information ; Sending SCPI command: ROUTE:BANK:STATE? BANK4, Answer: 0
+00:00:23.845807 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'BANK4 State'.
+00:00:23.845922 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification \ Test 4.9: Open all banks (verify route)" completed with verdict 'Pass'. [767 ms]
+00:00:23.845990 ; TestPlan       ; Information ; "4.0-4.9 Bank Relays Route Verification" completed with verdict 'Pass'. [4.39 s]
+00:00:23.846039 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check" started.
+00:00:23.846107 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Set 5.0: Turn-On 5VDC DUT Power" started.
+00:00:23.846130 ; TestStep       ; Information ; Executing relay actions...
+00:00:23.846132 ; TestStep       ; Information ; Closing relay 5V_DUT
+00:00:23.846133 ; TestStep       ; Information ; Sending SCPI command: SYSTEM:OUTPUT ON
+00:00:23.846323 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:OUTPUT ON [156 us]
+00:00:23.846371 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Set 5.0: Turn-On 5VDC DUT Power" completed with verdict 'Pass'. [232 us]
+00:00:23.846450 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Test 5.0: PWR Module bus voltage (0VDC), read Vdc" started.
+00:00:23.846475 ; TestStep       ; Information ; Selected PWR Function: Load_Voltage
+00:00:23.846475 ; TestStep       ; Information ; Reading Power load voltage...
+00:00:23.846476 ; TestStep       ; Information ; Sending SCPI command: ANA:PWR:VOLT?
+00:00:24.149797 ; InterconnectIO ; Debug       ; SCPI >> ANA:PWR:VOLT? [303 ms]
+00:00:24.149806 ; InterconnectIO ; Debug       ; SCPI << 0.884000 
+00:00:24.149819 ; TestStep       ; Information ; Load Voltage read: 0.884000 Volt. Limits are set to: >= 0 and <= 1
+00:00:24.149828 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Load Voltage'.
+00:00:24.149942 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Test 5.0: PWR Module bus voltage (0VDC), read Vdc" completed with verdict 'Pass'. [303 ms]
+00:00:24.150048 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Test 5.1: PWR Module zero current with no load, read I(mA)" started.
+00:00:24.150081 ; TestStep       ; Information ; Selected PWR Function: Current_mA
+00:00:24.150082 ; TestStep       ; Information ; Reading current in mA...
+00:00:24.150083 ; TestStep       ; Information ; Sending SCPI command: ANA:PWR:Ima?
+00:00:24.309803 ; InterconnectIO ; Debug       ; SCPI >> ANA:PWR:Ima? [159 ms]
+00:00:24.309807 ; InterconnectIO ; Debug       ; SCPI << 0.00000 
+00:00:24.309818 ; TestStep       ; Information ; 0-2000 mA Current read read: 0.00000 mA. Limits are set to: >= -0.2 and <= 0.2
+00:00:24.309825 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Current'.
+00:00:24.309961 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Test 5.1: PWR Module zero current with no load, read I(mA)" completed with verdict 'Pass'. [159 ms]
+00:00:24.310126 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Test 5.2 ADC0 No voltage" started.
+00:00:24.310165 ; TestStep       ; Information ; Selected ADC Source: ADC0
+00:00:24.310166 ; TestStep       ; Information ; Reading from ADC0...
+00:00:24.310167 ; TestStep       ; Information ; Sending SCPI command: ANA:ADC0:VOLT?
+00:00:24.453822 ; InterconnectIO ; Debug       ; SCPI >> ANA:ADC0:VOLT? [143 ms]
+00:00:24.453835 ; InterconnectIO ; Debug       ; SCPI << 1.60620 
+00:00:24.453847 ; TestStep       ; Information ; ADC0 read: 1.60620 Volt. Limits are set to: > -0.1 and < 3
+00:00:24.453857 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'ADC0'.
+00:00:24.453957 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Test 5.2 ADC0 No voltage" completed with verdict 'Pass'. [143 ms]
+00:00:24.454052 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Test 5.3 ADC1 No voltage" started.
+00:00:24.454093 ; TestStep       ; Information ; Selected ADC Source: ADC1
+00:00:24.454094 ; TestStep       ; Information ; Reading from ADC1...
+00:00:24.454095 ; TestStep       ; Information ; Sending SCPI command: ANA:ADC1:VOLT?
+00:00:24.613829 ; InterconnectIO ; Debug       ; SCPI >> ANA:ADC1:VOLT? [159 ms]
+00:00:24.613833 ; InterconnectIO ; Debug       ; SCPI << 2.99927 
+00:00:24.613848 ; TestStep       ; Information ; ADC1 read: 2.99927 Volt. Limits are set to: > 0 and < 3
+00:00:24.613857 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'ADC1'.
+00:00:24.614003 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Test 5.3 ADC1 No voltage" completed with verdict 'Pass'. [159 ms]
+00:00:24.614096 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Test 5.4 VSYS voltage" started.
+00:00:24.614131 ; TestStep       ; Information ; Selected ADC Source: VSYS
+00:00:24.614132 ; TestStep       ; Information ; Reading Master Pico VSYS voltage...
+00:00:24.614133 ; TestStep       ; Information ; Sending SCPI command: ANA:ADC:VSYS?
+00:00:24.773807 ; InterconnectIO ; Debug       ; SCPI >> ANA:ADC:VSYS? [159 ms]
+00:00:24.773817 ; InterconnectIO ; Debug       ; SCPI << 5.06909 
+00:00:24.773828 ; TestStep       ; Information ; VSYS read: 5.06909 Volt. Limits are set to: > 4.8 and < 5.2
+00:00:24.773837 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'VSYS'.
+00:00:24.773963 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Test 5.4 VSYS voltage" completed with verdict 'Pass'. [159 ms]
+00:00:24.774052 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Test 5.5 Temperature Check" started.
+00:00:24.774082 ; TestStep       ; Information ; Selected ADC Source: TEMPERATURE
+00:00:24.774083 ; TestStep       ; Information ; Reading Master Pico temperature sensor...
+00:00:24.774083 ; TestStep       ; Information ; Sending SCPI command: ANA:ADC:TEMP?
+00:00:24.917854 ; InterconnectIO ; Debug       ; SCPI >> ANA:ADC:TEMP? [143 ms]
+00:00:24.917859 ; InterconnectIO ; Debug       ; SCPI << 29.9473 
+00:00:24.917881 ; TestStep       ; Information ; TEMP(C) read: 29.9473 Celsius. Limits are set to: > 15 and < 35
+00:00:24.917893 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'TEMP(C)'.
+00:00:24.918038 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Test 5.5 Temperature Check" completed with verdict 'Pass'. [143 ms]
+00:00:24.918218 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Set 5.6  DAC Voltage" started.
+00:00:24.918766 ; InterconnectIO ; Debug       ; SCPI >> ANA:DAC:VOLT 2.9 [201 us]
+00:00:24.918768 ; TestStep       ; Information ; DAC set voltage value: 2.9V
+00:00:24.918770 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'DAC SetVolt'.
+00:00:24.918811 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check \ Set 5.6  DAC Voltage" completed with verdict 'Pass'. [572 us]
+00:00:24.918865 ; TestPlan       ; Information ; "5.0-5.6 Special Modules Check" completed with verdict 'Pass'. [1.07 s]
+00:00:24.918903 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation" started.
+00:00:24.919029 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.0: Open LPR1 and Close LPR2" started.
+00:00:24.919055 ; TestStep       ; Information ; Executing relay actions...
+00:00:24.919056 ; TestStep       ; Information ; Opening relay LPR1
+00:00:24.919057 ; TestStep       ; Information ; Sending SCPI command: ROUTE:OPEN:PWR LPR1
+00:00:24.919239 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:OPEN:PWR LPR1 [163 us]
+00:00:24.919241 ; TestStep       ; Information ; Closing relay LPR2
+00:00:24.919242 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:PWR LPR2
+00:00:24.919392 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:PWR LPR2 [139 us]
+00:00:24.919460 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.0: Open LPR1 and Close LPR2" completed with verdict 'Pass'. [398 us]
+00:00:24.919507 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.1: Open LPR2 and Close LPR1" started.
+00:00:24.919533 ; TestStep       ; Information ; Executing relay actions...
+00:00:24.919534 ; TestStep       ; Information ; Closing relay LPR1
+00:00:24.919535 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:PWR LPR1
+00:00:24.919672 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:PWR LPR1 [130 us]
+00:00:24.919674 ; TestStep       ; Information ; Opening relay LPR2
+00:00:24.919674 ; TestStep       ; Information ; Sending SCPI command: ROUTE:OPEN:PWR LPR2
+00:00:24.919797 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:OPEN:PWR LPR2 [116 us]
+00:00:24.919884 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.1: Open LPR2 and Close LPR1" completed with verdict 'Pass'. [326 us]
+00:00:24.919944 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.2: Open LPR1" started.
+00:00:24.919973 ; TestStep       ; Information ; Executing relay actions...
+00:00:24.919974 ; TestStep       ; Information ; Opening relay LPR1
+00:00:24.919975 ; TestStep       ; Information ; Sending SCPI command: ROUTE:OPEN:PWR LPR1
+00:00:24.920140 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:OPEN:PWR LPR1 [153 us]
+00:00:24.920195 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.2: Open LPR1" completed with verdict 'Pass'. [218 us]
+00:00:24.920242 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.3: Close HPR1" started.
+00:00:24.920271 ; TestStep       ; Information ; Executing relay actions...
+00:00:24.920272 ; TestStep       ; Information ; Closing relay HPR1
+00:00:24.920273 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:PWR HPR1
+00:00:24.920422 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:PWR HPR1 [141 us]
+00:00:24.920468 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.3: Close HPR1" completed with verdict 'Pass'. [197 us]
+00:00:24.920504 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.4: Open HPR1" started.
+00:00:24.920527 ; TestStep       ; Information ; Executing relay actions...
+00:00:24.920528 ; TestStep       ; Information ; Opening relay HPR1
+00:00:24.920529 ; TestStep       ; Information ; Sending SCPI command: ROUTE:OPEN:PWR HPR1
+00:00:24.920661 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:OPEN:PWR HPR1 [126 us]
+00:00:24.920701 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.4: Open HPR1" completed with verdict 'Pass'. [171 us]
+00:00:24.920742 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.5: Close SSR1" started.
+00:00:24.920764 ; TestStep       ; Information ; Executing relay actions...
+00:00:24.920765 ; TestStep       ; Information ; Closing relay SSR1
+00:00:24.920766 ; TestStep       ; Information ; Sending SCPI command: ROUTE:CLOSE:PWR SSR1
+00:00:24.920902 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:CLOSE:PWR SSR1 [129 us]
+00:00:24.920947 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.5: Close SSR1" completed with verdict 'Pass'. [174 us]
+00:00:24.920984 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.6: Open SSR1" started.
+00:00:24.921006 ; TestStep       ; Information ; Executing relay actions...
+00:00:24.921008 ; TestStep       ; Information ; Opening relay SSR1
+00:00:24.921008 ; TestStep       ; Information ; Sending SCPI command: ROUTE:OPEN:PWR SSR1
+00:00:24.921139 ; InterconnectIO ; Debug       ; SCPI >> ROUTE:OPEN:PWR SSR1 [124 us]
+00:00:24.921175 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation \ Set 6.6: Open SSR1" completed with verdict 'Pass'. [168 us]
+00:00:24.921213 ; TestPlan       ; Information ; "6.0-6.6 Power Relays Actuation" completed with verdict 'Pass'. [2.30 ms]
+00:00:24.921242 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back" started.
+00:00:24.921280 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.0: Enable Master I2C (config read-back)" started.
+00:00:24.921298 ; TestStep       ; Information ; I2C Communication Enabled
+00:00:24.921299 ; TestStep       ; Information ; Sending SCPI command: COM:INITIALIZE:ENABLE I2C
+00:00:24.921425 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:ENABLE I2C [120 us]
+00:00:26.741850 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:STATUS? I2C [1.82 s]
+00:00:26.741862 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:26.741870 ; TestStep       ; Information ; SCPI query: COM:INITIALIZE:STATUS? I2C, Answer: 1
+00:00:26.741879 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'I2C Status'.
+00:00:26.741880 ; TestStep       ; Information ; I2C Communication Parameters
+00:00:26.741887 ; TestStep       ; Information ; Sending SCPI command: COM:I2C:BAUDRATE 100000
+00:00:26.742208 ; InterconnectIO ; Debug       ; SCPI >> COM:I2C:BAUDRATE 100000 [211 us]
+00:00:27.045778 ; InterconnectIO ; Debug       ; SCPI >> COM:I2C:BAUDRATE? [303 ms]
+00:00:27.045786 ; InterconnectIO ; Debug       ; SCPI << 100000 
+00:00:27.045792 ; TestStep       ; Information ; SCPI query: COM:I2C:BAUDRATE?, Answer: 100000
+00:00:27.045798 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'I2C Baudrate'.
+00:00:27.045802 ; TestStep       ; Information ; Sending SCPI command: COM:I2C:DATABITS 8
+00:00:27.045987 ; InterconnectIO ; Debug       ; SCPI >> COM:I2C:DATABITS 8 [152 us]
+00:00:27.349789 ; InterconnectIO ; Debug       ; SCPI >> COM:I2C:DATABITS? [303 ms]
+00:00:27.349795 ; InterconnectIO ; Debug       ; SCPI << 8 
+00:00:27.349801 ; TestStep       ; Information ; SCPI query: COM:I2C:DATABITS?, Answer: 8
+00:00:27.349807 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'I2C Databits'.
+00:00:27.349810 ; TestStep       ; Information ; Sending SCPI command: COM:I2C:ADDRESS 32
+00:00:27.350052 ; InterconnectIO ; Debug       ; SCPI >> COM:I2C:ADDRESS 32 [173 us]
+00:00:27.669778 ; InterconnectIO ; Debug       ; SCPI >> COM:I2C:ADDRESS? [319 ms]
+00:00:27.669786 ; InterconnectIO ; Debug       ; SCPI << 32 
+00:00:27.669793 ; TestStep       ; Information ; SCPI query: COM:I2C:ADDRESS?, Answer: 32
+00:00:27.669800 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'I2C Address'.
+00:00:27.669962 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.0: Enable Master I2C (config read-back)" completed with verdict 'Pass'. [2.74 s]
+00:00:27.670051 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.1: Disable Master I2C (config read-back)" started.
+00:00:27.670082 ; TestStep       ; Information ; Sending SCPI command: COM:INITIALIZE:DISABLE I2C
+00:00:27.670411 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:DISABLE I2C [175 us]
+00:00:27.973766 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:STATUS? I2C [303 ms]
+00:00:27.973775 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:27.973785 ; TestStep       ; Information ; SCPI query: COM:INITIALIZE:STATUS? I2C, Answer: 0
+00:00:27.973791 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'I2C Status'.
+00:00:27.973889 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.1: Disable Master I2C (config read-back)" completed with verdict 'Pass'. [303 ms]
+00:00:27.974021 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.2: Serial Config O72 @ 115200 (config read-back)" started.
+00:00:27.974052 ; TestStep       ; Information ; Serial Communication Enabled
+00:00:27.974055 ; TestStep       ; Information ; Sending SCPI command: COM:INITIALIZE:ENABLE SERIAL
+00:00:27.974293 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:ENABLE SERIAL [175 us]
+00:00:28.277816 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:STATUS? SERIAL [303 ms]
+00:00:28.277828 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:28.277836 ; TestStep       ; Information ; SCPI query: COM:INITIALIZE:STATUS? SERIAL, Answer: 1
+00:00:28.277844 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Status'.
+00:00:28.277845 ; TestStep       ; Information ; Serial Communication Parameters
+00:00:28.277851 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:BAUDRATE 115200
+00:00:28.278469 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:BAUDRATE 115200 [208 us]
+00:00:28.581804 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:BAUDRATE? [303 ms]
+00:00:28.581814 ; InterconnectIO ; Debug       ; SCPI << 115207 
+00:00:28.581820 ; TestStep       ; Information ; SCPI query: COM:SERIAL:BAUDRATE?, Answer: 115207
+00:00:28.581827 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Baudrate'.
+00:00:28.581832 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:PROTOCOL 7O2
+00:00:28.582030 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:PROTOCOL 7O2 [166 us]
+00:00:28.885763 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:PROTOCOL? [303 ms]
+00:00:28.885773 ; InterconnectIO ; Debug       ; SCPI << "7O2" 
+00:00:28.885779 ; TestStep       ; Information ; SCPI query: COM:SERIAL:PROTOCOL?, Answer: "7O2"
+00:00:28.885788 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Protocol'.
+00:00:28.885793 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:EOL 1
+00:00:28.886019 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:EOL 1 [180 us]
+00:00:29.189759 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:EOL? [303 ms]
+00:00:29.189768 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:29.189774 ; TestStep       ; Information ; SCPI query: COM:SERIAL:EOL?, Answer: 1
+00:00:29.189780 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Eol'.
+00:00:29.189783 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:Handshake 0
+00:00:29.190022 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:Handshake 0 [177 us]
+00:00:29.493792 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:Handshake? [303 ms]
+00:00:29.493802 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:29.493811 ; TestStep       ; Information ; SCPI query: COM:SERIAL:Handshake?, Answer: 0
+00:00:29.493820 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial HandShake'.
+00:00:29.493826 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:TIMEOUT 1000
+00:00:29.494222 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:TIMEOUT 1000 [214 us]
+00:00:29.797812 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:TIMEOUT? [303 ms]
+00:00:29.797825 ; InterconnectIO ; Debug       ; SCPI << 1000 
+00:00:29.797836 ; TestStep       ; Information ; SCPI query: COM:SERIAL:TIMEOUT?, Answer: 1000
+00:00:29.797852 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Timeout'.
+00:00:29.798010 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.2: Serial Config O72 @ 115200 (config read-back)" completed with verdict 'Pass'. [1.82 s]
+00:00:29.798135 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.3: Serial Config N81 @ 38400 (config read-back)" started.
+00:00:29.798168 ; TestStep       ; Information ; Serial Communication Enabled
+00:00:29.798171 ; TestStep       ; Information ; Sending SCPI command: COM:INITIALIZE:ENABLE SERIAL
+00:00:29.798437 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:ENABLE SERIAL [201 us]
+00:00:30.101800 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:STATUS? SERIAL [303 ms]
+00:00:30.101808 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:30.101814 ; TestStep       ; Information ; SCPI query: COM:INITIALIZE:STATUS? SERIAL, Answer: 1
+00:00:30.101822 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Status'.
+00:00:30.101822 ; TestStep       ; Information ; Serial Communication Parameters
+00:00:30.101826 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:BAUDRATE 38400
+00:00:30.102087 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:BAUDRATE 38400 [203 us]
+00:00:30.405752 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:BAUDRATE? [303 ms]
+00:00:30.405759 ; InterconnectIO ; Debug       ; SCPI << 38399 
+00:00:30.405765 ; TestStep       ; Information ; SCPI query: COM:SERIAL:BAUDRATE?, Answer: 38399
+00:00:30.405771 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Baudrate'.
+00:00:30.405776 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:PROTOCOL 8N1
+00:00:30.406034 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:PROTOCOL 8N1 [198 us]
+00:00:30.709755 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:PROTOCOL? [303 ms]
+00:00:30.709763 ; InterconnectIO ; Debug       ; SCPI << "8N1" 
+00:00:30.709769 ; TestStep       ; Information ; SCPI query: COM:SERIAL:PROTOCOL?, Answer: "8N1"
+00:00:30.709776 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Protocol'.
+00:00:30.709780 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:EOL 1
+00:00:30.710013 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:EOL 1 [167 us]
+00:00:31.013812 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:EOL? [303 ms]
+00:00:31.013820 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:31.013827 ; TestStep       ; Information ; SCPI query: COM:SERIAL:EOL?, Answer: 1
+00:00:31.013835 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Eol'.
+00:00:31.013838 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:Handshake 0
+00:00:31.014119 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:Handshake 0 [197 us]
+00:00:31.317788 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:Handshake? [303 ms]
+00:00:31.317798 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:31.317807 ; TestStep       ; Information ; SCPI query: COM:SERIAL:Handshake?, Answer: 0
+00:00:31.317814 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial HandShake'.
+00:00:31.317819 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:TIMEOUT 1000
+00:00:31.318073 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:TIMEOUT 1000 [209 us]
+00:00:31.621746 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:TIMEOUT? [303 ms]
+00:00:31.621754 ; InterconnectIO ; Debug       ; SCPI << 1000 
+00:00:31.621760 ; TestStep       ; Information ; SCPI query: COM:SERIAL:TIMEOUT?, Answer: 1000
+00:00:31.621766 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Timeout'.
+00:00:31.621887 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.3: Serial Config N81 @ 38400 (config read-back)" completed with verdict 'Pass'. [1.82 s]
+00:00:31.621973 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.4: Serial Config E61 @ 19200 (config read-back)" started.
+00:00:31.622001 ; TestStep       ; Information ; Serial Communication Enabled
+00:00:31.622002 ; TestStep       ; Information ; Sending SCPI command: COM:INITIALIZE:ENABLE SERIAL
+00:00:31.622274 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:ENABLE SERIAL [182 us]
+00:00:31.925748 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:STATUS? SERIAL [303 ms]
+00:00:31.925756 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:31.925761 ; TestStep       ; Information ; SCPI query: COM:INITIALIZE:STATUS? SERIAL, Answer: 1
+00:00:31.925767 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Status'.
+00:00:31.925768 ; TestStep       ; Information ; Serial Communication Parameters
+00:00:31.925771 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:BAUDRATE 19200
+00:00:31.926013 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:BAUDRATE 19200 [175 us]
+00:00:32.229895 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:BAUDRATE? [303 ms]
+00:00:32.229910 ; InterconnectIO ; Debug       ; SCPI << 19199 
+00:00:32.229923 ; TestStep       ; Information ; SCPI query: COM:SERIAL:BAUDRATE?, Answer: 19199
+00:00:32.229941 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Baudrate'.
+00:00:32.229951 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:PROTOCOL 6E1
+00:00:32.230380 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:PROTOCOL 6E1 [244 us]
+00:00:32.533792 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:PROTOCOL? [303 ms]
+00:00:32.533802 ; InterconnectIO ; Debug       ; SCPI << "6E1" 
+00:00:32.533810 ; TestStep       ; Information ; SCPI query: COM:SERIAL:PROTOCOL?, Answer: "6E1"
+00:00:32.533821 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Protocol'.
+00:00:32.533826 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:EOL 1
+00:00:32.534050 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:EOL 1 [169 us]
+00:00:32.837758 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:EOL? [303 ms]
+00:00:32.837766 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:32.837775 ; TestStep       ; Information ; SCPI query: COM:SERIAL:EOL?, Answer: 1
+00:00:32.837782 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Eol'.
+00:00:32.837785 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:Handshake 0
+00:00:32.837980 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:Handshake 0 [159 us]
+00:00:33.141792 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:Handshake? [303 ms]
+00:00:33.141804 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:33.141811 ; TestStep       ; Information ; SCPI query: COM:SERIAL:Handshake?, Answer: 0
+00:00:33.141818 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial HandShake'.
+00:00:33.141823 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:TIMEOUT 1000
+00:00:33.142263 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:TIMEOUT 1000 [221 us]
+00:00:33.461771 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:TIMEOUT? [319 ms]
+00:00:33.461779 ; InterconnectIO ; Debug       ; SCPI << 1000 
+00:00:33.461785 ; TestStep       ; Information ; SCPI query: COM:SERIAL:TIMEOUT?, Answer: 1000
+00:00:33.461791 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Timeout'.
+00:00:33.461890 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.4: Serial Config E61 @ 19200 (config read-back)" completed with verdict 'Pass'. [1.84 s]
+00:00:33.461975 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.5: Serial Config N82 @ 57600 + Handshake (config read-back)" started.
+00:00:33.462002 ; TestStep       ; Information ; Serial Communication Enabled
+00:00:33.462003 ; TestStep       ; Information ; Sending SCPI command: COM:INITIALIZE:ENABLE SERIAL
+00:00:33.462240 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:ENABLE SERIAL [180 us]
+00:00:33.765765 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:STATUS? SERIAL [303 ms]
+00:00:33.765776 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:33.765783 ; TestStep       ; Information ; SCPI query: COM:INITIALIZE:STATUS? SERIAL, Answer: 1
+00:00:33.765791 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Status'.
+00:00:33.765792 ; TestStep       ; Information ; Serial Communication Parameters
+00:00:33.765797 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:BAUDRATE 57600
+00:00:33.766113 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:BAUDRATE 57600 [242 us]
+00:00:34.069810 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:BAUDRATE? [303 ms]
+00:00:34.069823 ; InterconnectIO ; Debug       ; SCPI << 57597 
+00:00:34.069847 ; TestStep       ; Information ; SCPI query: COM:SERIAL:BAUDRATE?, Answer: 57597
+00:00:34.069858 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Baudrate'.
+00:00:34.069867 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:PROTOCOL 8N2
+00:00:34.070158 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:PROTOCOL 8N2 [232 us]
+00:00:34.373809 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:PROTOCOL? [303 ms]
+00:00:34.373819 ; InterconnectIO ; Debug       ; SCPI << "8N2" 
+00:00:34.373827 ; TestStep       ; Information ; SCPI query: COM:SERIAL:PROTOCOL?, Answer: "8N2"
+00:00:34.373837 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Protocol'.
+00:00:34.373868 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:EOL 1
+00:00:34.374172 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:EOL 1 [250 us]
+00:00:34.677800 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:EOL? [303 ms]
+00:00:34.677812 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:34.677819 ; TestStep       ; Information ; SCPI query: COM:SERIAL:EOL?, Answer: 1
+00:00:34.677829 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Eol'.
+00:00:34.677937 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:Handshake 1
+00:00:34.678452 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:Handshake 1 [230 us]
+00:00:34.981726 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:Handshake? [303 ms]
+00:00:34.981734 ; InterconnectIO ; Debug       ; SCPI << 1 
+00:00:34.981741 ; TestStep       ; Information ; SCPI query: COM:SERIAL:Handshake?, Answer: 1
+00:00:34.981748 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial HandShake'.
+00:00:34.981753 ; TestStep       ; Information ; Sending SCPI command: COM:SERIAL:TIMEOUT 1000
+00:00:34.982021 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:TIMEOUT 1000 [217 us]
+00:00:35.285766 ; InterconnectIO ; Debug       ; SCPI >> COM:SERIAL:TIMEOUT? [303 ms]
+00:00:35.285775 ; InterconnectIO ; Debug       ; SCPI << 1000 
+00:00:35.285782 ; TestStep       ; Information ; SCPI query: COM:SERIAL:TIMEOUT?, Answer: 1000
+00:00:35.285790 ; TestStep       ; Information ; SerialNumber not assigned yet. Queuing result for 'Serial Timeout'.
+00:00:35.285906 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.5: Serial Config N82 @ 57600 + Handshake (config read-back)" completed with verdict 'Pass'. [1.82 s]
+00:00:35.286010 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Set 7.6: Disable Serial Config" started.
+00:00:35.286042 ; TestStep       ; Information ; Sending SCPI command: COM:INITIALIZE:DISABLE SERIAL
+00:00:35.286332 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:DISABLE SERIAL [202 us]
+00:00:35.589738 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:STATUS? SERIAL [303 ms]
+00:00:35.589747 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:35.589753 ; TestStep       ; Information ; SCPI query: COM:INITIALIZE:STATUS? SERIAL, Answer: 0
+00:00:35.589878 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back \ Set 7.6: Disable Serial Config" completed with verdict 'Pass'. [303 ms]
+00:00:35.589958 ; TestPlan       ; Information ; "7.0-7.5 I2C and Serial Configuration Read-back" completed with verdict 'Pass'. [10.6 s]
+00:00:35.590033 ; TestPlan       ; Information ; "Set 8.0: Disable Master I2C" started.
+00:00:35.590067 ; TestStep       ; Information ; Sending SCPI command: COM:INITIALIZE:DISABLE I2C
+00:00:35.590323 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:DISABLE I2C [220 us]
+00:00:35.893745 ; InterconnectIO ; Debug       ; SCPI >> COM:INITIALIZE:STATUS? I2C [303 ms]
+00:00:35.893754 ; InterconnectIO ; Debug       ; SCPI << 0 
+00:00:35.893760 ; TestStep       ; Information ; SCPI query: COM:INITIALIZE:STATUS? I2C, Answer: 0
+00:00:35.893866 ; TestPlan       ; Information ; "Set 8.0: Disable Master I2C" completed with verdict 'Pass'. [303 ms]
+00:00:35.893963 ; TestPlan       ; Information ; "Set 8.0: Turn-OFF DUT Power" started.
+00:00:35.894001 ; TestStep       ; Information ; Executing relay actions...
+00:00:35.894006 ; TestStep       ; Information ; Opening relay 5V_DUT
+00:00:35.894007 ; TestStep       ; Information ; Sending SCPI command: SYSTEM:OUTPUT OFF
+00:00:35.894340 ; InterconnectIO ; Debug       ; SCPI >> SYSTEM:OUTPUT OFF [219 us]
+00:00:35.894437 ; TestPlan       ; Information ; "Set 8.0: Turn-OFF DUT Power" completed with verdict 'Pass'. [419 us]
+00:00:35.894469 ; TestPlan       ; Debug       ; Test step runs finished. [35.4 s]
+00:00:35.894480 ; TestStep       ; Information ; Relay actions completed.
+00:00:35.894481 ; TestPlan       ; Debug       ; "Set 8.0: Turn-OFF DUT Power" PostPlanRun completed. [9.80 us]
+00:00:35.894485 ; TestPlan       ; Debug       ; "Set 8.0: Disable Master I2C" PostPlanRun completed. [2.80 us]
+00:00:35.894490 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Set 7.6: Disable Serial Config" PostPlanRun completed. [3.40 us]
+00:00:35.894492 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.5: Serial Config N82 @ 57600 + Handshake (config read-back)" PostPlanRun completed. [1.80 us]
+00:00:35.894495 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.4: Serial Config E61 @ 19200 (config read-back)" PostPlanRun completed. [1.60 us]
+00:00:35.894498 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.3: Serial Config N81 @ 38400 (config read-back)" PostPlanRun completed. [2.70 us]
+00:00:35.894505 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.2: Serial Config O72 @ 115200 (config read-back)" PostPlanRun completed. [5.70 us]
+00:00:35.894509 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.1: Disable Master I2C (config read-back)" PostPlanRun completed. [3.10 us]
+00:00:35.894513 ; TestPlan       ; Debug       ; "7.0-7.5 I2C and Serial Configuration Read-back \ Test 7.0: Enable Master I2C (config read-back)" PostPlanRun completed. [3.20 us]
+00:00:35.894517 ; TestStep       ; Information ; Relay actions completed.
+00:00:35.894520 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.6: Open SSR1" PostPlanRun completed. [6.10 us]
+00:00:35.894524 ; TestStep       ; Information ; Relay actions completed.
+00:00:35.894526 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.5: Close SSR1" PostPlanRun completed. [4.50 us]
+00:00:35.894528 ; TestStep       ; Information ; Relay actions completed.
+00:00:35.894531 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.4: Open HPR1" PostPlanRun completed. [1.70 us]
+00:00:35.894536 ; TestStep       ; Information ; Relay actions completed.
+00:00:35.894537 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.3: Close HPR1" PostPlanRun completed. [5.60 us]
+00:00:35.894538 ; TestStep       ; Information ; Relay actions completed.
+00:00:35.894539 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.2: Open LPR1" PostPlanRun completed. [1.30 us]
+00:00:35.894540 ; TestStep       ; Information ; Relay actions completed.
+00:00:35.894541 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.1: Open LPR2 and Close LPR1" PostPlanRun completed. [1.30 us]
+00:00:35.894543 ; TestStep       ; Information ; Relay actions completed.
+00:00:35.894544 ; TestPlan       ; Debug       ; "6.0-6.6 Power Relays Actuation \ Set 6.0: Open LPR1 and Close LPR2" PostPlanRun completed. [1.60 us]
+00:00:35.894547 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Set 5.6  DAC Voltage" PostPlanRun completed. [2.50 us]
+00:00:35.894550 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Test 5.5 Temperature Check" PostPlanRun completed. [2.60 us]
+00:00:35.894554 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Test 5.4 VSYS voltage" PostPlanRun completed. [2.40 us]
+00:00:35.894555 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Test 5.3 ADC1 No voltage" PostPlanRun completed. [1.00 us]
+00:00:35.894557 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Test 5.2 ADC0 No voltage" PostPlanRun completed. [1.20 us]
+00:00:35.894560 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Test 5.1: PWR Module zero current with no load, read I(mA)" PostPlanRun completed. [2.10 us]
+00:00:35.894562 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Test 5.0: PWR Module bus voltage (0VDC), read Vdc" PostPlanRun completed. [1.10 us]
+00:00:35.894563 ; TestStep       ; Information ; Relay actions completed.
+00:00:35.894564 ; TestPlan       ; Debug       ; "5.0-5.6 Special Modules Check \ Set 5.0: Turn-On 5VDC DUT Power" PostPlanRun completed. [1.20 us]
+00:00:35.894567 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.9: Open all banks (verify route)" PostPlanRun completed. [2.20 us]
+00:00:35.894576 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.8: Close BK1-CH8, BK2-CH0, BK3-CH1, BK4-CH2 (verify route)" PostPlanRun completed. [7.70 us]
+00:00:35.894578 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.7: Close BK1-CH7, BK2-CH8, BK3-CH0, BK4-CH1 (verify route)" PostPlanRun completed. [1.80 us]
+00:00:35.894580 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.6: Close BK1-CH6, BK2-CH7, BK3-CH8, BK4-CH0 (verify route)" PostPlanRun completed. [1.40 us]
+00:00:35.894582 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.5: Close BK1-CH5, BK2-CH6, BK3-CH7, BK4-CH8 (verify route)" PostPlanRun completed. [1.10 us]
+00:00:35.894584 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.4: Close BK1-CH4, BK2-CH5, BK3-CH6, BK4-CH7 (verify route)" PostPlanRun completed. [1.10 us]
+00:00:35.894586 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.3: Close BK1-CH3, BK2-CH4, BK3-CH5, BK4-CH6 (verify route)" PostPlanRun completed. [1.30 us]
+00:00:35.894589 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.2: Close BK1-CH2, BK2-CH3, BK3-CH4, BK4-CH5 (verify route)" PostPlanRun completed. [1.80 us]
+00:00:35.894591 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.1: Close BK1-CH1, BK2-CH2, BK3-CH3, BK4-CH4 (verify route)" PostPlanRun completed. [1.40 us]
+00:00:35.894593 ; TestPlan       ; Debug       ; "4.0-4.9 Bank Relays Route Verification \ Test 4.0: Close BK1-CH0, BK2-CH1, BK3-CH2, BK4-CH3 (verify route)" PostPlanRun completed. [900 ns]
+00:00:35.894596 ; TestPlan       ; Debug       ; "3.0-3.4 GPIO Read-back \ Set 3.5: Set GPIO = 0" PostPlanRun completed. [2.10 us]
+00:00:35.894598 ; TestPlan       ; Debug       ; "3.0-3.4 GPIO Read-back \ Test 3.4: GPIO M1IO1/S1IO9 High, M1IO0/S1IO8/FLAG Low write/read-back" PostPlanRun completed. [1.40 us]
+00:00:35.894600 ; TestPlan       ; Debug       ; "3.0-3.4 GPIO Read-back \ Test 3.3: GPIO M1IO0/S1IO8/FLAG High, M1IO1/S1IO9 Low write/read-back" PostPlanRun completed. [1.10 us]
+00:00:35.894603 ; TestPlan       ; Debug       ; "3.0-3.4 GPIO Read-back \ Test 3.2: GPIO all Low write/read-back" PostPlanRun completed. [2.60 us]
+00:00:35.894605 ; TestPlan       ; Debug       ; "3.0-3.4 GPIO Read-back \ Test 3.1: GPIO all High write/read-back" PostPlanRun completed. [1.30 us]
+00:00:35.894608 ; TestPlan       ; Debug       ; "3.0-3.4 GPIO Read-back \ Test 3.0: GPIO direction read-back (M1IO0..FLAG output, CTRL input)" PostPlanRun completed. [2.10 us]
+00:00:35.894611 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.8: Port 0 = 0" PostPlanRun completed. [1.90 us]
+00:00:35.894616 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.8: Direction Port 0: Output, Port 1: Input" PostPlanRun completed. [3.90 us]
+00:00:35.894621 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.8: Port 1 = 0" PostPlanRun completed. [4.00 us]
+00:00:35.894624 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.7: Port 1 = 0x00(0) write/read-back" PostPlanRun completed. [2.60 us]
+00:00:35.894626 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.6: Port 1 = 0xFF(255) write/read-back" PostPlanRun completed. [1.40 us]
+00:00:35.894628 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.5: Port 1 = 0xAA(170) write/read-back" PostPlanRun completed. [1.20 us]
+00:00:35.894630 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.4: Port 1 = 0x55(85) write/read-back" PostPlanRun completed. [1.20 us]
+00:00:35.894632 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.3: Port 0 = 0x00(0) write/read-back" PostPlanRun completed. [1.40 us]
+00:00:35.894635 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.2: Port 0 = 0xFF(255) write/read-back" PostPlanRun completed. [1.40 us]
+00:00:35.894637 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.1: Port 0 = 0xAA(170) write/read-back" PostPlanRun completed. [1.10 us]
+00:00:35.894639 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Test 2.0: Port 0 = 0x55(85) write/read-back" PostPlanRun completed. [1.30 us]
+00:00:35.894641 ; TestPlan       ; Debug       ; "2.0-2.7 Digital Port 0 and Port 1 Read-back \ Set 2.0: Direction Port 0: Output, Port 1: Output" PostPlanRun completed. [1.40 us]
+00:00:35.894645 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Set 1.8 Set Default Configuration Parameter" PostPlanRun completed. [2.40 us]
+00:00:35.894647 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.7 Read Configuration Parameter" PostPlanRun completed. [2.10 us]
+00:00:35.894649 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Set 1.6 Write Configuration Parameter" PostPlanRun completed. [1.10 us]
+00:00:35.894651 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.5 Check PARTNUMBER Parameter" PostPlanRun completed. [1.40 us]
+00:00:35.894655 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.4 Read Full Configuration" PostPlanRun completed. [2.70 us]
+00:00:35.894657 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.3: Error LED OFF with state check" PostPlanRun completed. [1.90 us]
+00:00:35.894660 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.2: Error LED ON with state check" PostPlanRun completed. [1.50 us]
+00:00:35.894663 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.1: Pico Slaves Disable/Enable with state check" PostPlanRun completed. [2.00 us]
+00:00:35.894665 ; TestPlan       ; Debug       ; "1.0-1.8 System Check \ Test 1.0: *IDN? and *TST? check" PostPlanRun completed. [2.20 us]
+00:00:35.894667 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: OPC To complete Setup" PostPlanRun completed. [1.00 us]
+00:00:35.894669 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Disable I2C" PostPlanRun completed. [1.30 us]
+00:00:35.894672 ; TestStep       ; Information ; Open Collector actions completed.
+00:00:35.894674 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Init OC = Open" PostPlanRun completed. [3.30 us]
+00:00:35.894676 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ set 0.1: Wait to complete #2" PostPlanRun completed. [1.50 us]
+00:00:35.894678 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Set GPIO = 0" PostPlanRun completed. [1.10 us]
+00:00:35.894680 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Init GPIO Direction" PostPlanRun completed. [1.30 us]
+00:00:35.894682 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ set 0.1: Wait to complete " PostPlanRun completed. [1.40 us]
+00:00:35.894684 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Port0 Clear" PostPlanRun completed. [1.30 us]
+00:00:35.894686 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Port0: Output, Port1: Input" PostPlanRun completed. [1.10 us]
+00:00:35.894689 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Error Led OFF" PostPlanRun completed. [2.10 us]
+00:00:35.894691 ; TestPlan       ; Debug       ; "0.1 Resource Initialization \ Set 0.1: Pico Slaves Disable/Enable" PostPlanRun completed. [1.10 us]
+00:00:35.894692 ; TestStep       ; Information ; Relay actions completed.
+00:00:35.894693 ; TestPlan       ; Debug       ; "Set 0.0: Turn OFF DUT Power" PostPlanRun completed. [1.40 us]
+00:00:35.894695 ; TestPlan       ; Debug       ; "Set 0.0: Load Validation TAP Settings" PostPlanRun completed. [1.90 us]
+00:00:35.894772 ; Summary        ; Information ; -------- Summary of test plan started 11/30/2026 10:24:00 --------
+00:00:35.894777 ; Summary        ; Information ;  Dialog                                             1.70 s    Pass   
+00:00:35.894779 ; Summary        ; Information ;  Set 0.0: Load Validation TAP Settings              81.9 us   Pass   
+00:00:35.894780 ; Summary        ; Information ;  Set 0.0: Turn OFF DUT Power                         335 us   Pass   
+00:00:35.894782 ; Summary        ; Information ;  0.1 Resource Initialization                        3.62 s    Pass   
+00:00:35.894783 ; Summary        ; Information ;    Set 0.1: Pico Slaves Disable/Enable               101 ms   Pass   
+00:00:35.894785 ; Summary        ; Information ;    Set 0.1: Error Led OFF                            153 us   Pass   
+00:00:35.894786 ; Summary        ; Information ;    Set 0.1: Port0: Output, Port1: Input              246 us   Pass   
+00:00:35.894787 ; Summary        ; Information ;    Set 0.1: Port0 Clear                              205 us   Pass   
+00:00:35.894788 ; Summary        ; Information ;    set 0.1: Wait to complete                         973 ms   Pass   
+00:00:35.894790 ; Summary        ; Information ;    Set 0.1: Init GPIO Direction                     1.05 ms   Pass   
+00:00:35.894791 ; Summary        ; Information ;    Set 0.1: Set GPIO = 0                             726 us   Pass   
+00:00:35.894796 ; Summary        ; Information ;    set 0.1: Wait to complete #2                     1.72 s    Pass   
+00:00:35.894797 ; Summary        ; Information ;    Set 0.1: Init OC = Open                           646 us   Pass   
+00:00:35.894798 ; Summary        ; Information ;    Set 0.1: Disable I2C                              750 ms   Pass   
+00:00:35.894799 ; Summary        ; Information ;    Set 0.1: OPC To complete Setup                   63.8 ms   Pass   
+00:00:35.894801 ; Summary        ; Information ;  1.0-1.8 System Check                               2.22 s    Pass   
+00:00:35.894802 ; Summary        ; Information ;    Test 1.0: *IDN? and *TST? check                   160 ms   Pass   
+00:00:35.894803 ; Summary        ; Information ;    Test 1.1: Pico Slaves Disable/Enable with state check       655 ms   Pass   
+00:00:35.894804 ; Summary        ; Information ;    Test 1.2: Error LED ON with state check           303 ms   Pass   
+00:00:35.894806 ; Summary        ; Information ;    Test 1.3: Error LED OFF with state check          305 ms   Pass   
+00:00:35.894807 ; Summary        ; Information ;    Test 1.4 Read Full Configuration                  275 ms   Pass   
+00:00:35.894808 ; Summary        ; Information ;    Test 1.5 Check PARTNUMBER Parameter               159 ms   Pass   
+00:00:35.894809 ; Summary        ; Information ;    Set 1.6 Write Configuration Parameter             346 us   Pass   
+00:00:35.894810 ; Summary        ; Information ;    Test 1.7 Read Configuration Parameter             367 ms   Pass   
+00:00:35.894811 ; Summary        ; Information ;    Set 1.8 Set Default Configuration Parameter       395 us   Pass   
+00:00:35.894812 ; Summary        ; Information ;  2.0-2.7 Digital Port 0 and Port 1 Read-back        2.96 s    Pass   
+00:00:35.894814 ; Summary        ; Information ;    Set 2.0: Direction Port 0: Output, Port 1: Output       467 us   Pass   
+00:00:35.894815 ; Summary        ; Information ;    Test 2.0: Port 0 = 0x55(85) write/read-back       830 ms   Pass   
+00:00:35.894816 ; Summary        ; Information ;    Test 2.1: Port 0 = 0xAA(170) write/read-back       303 ms   Pass   
+00:00:35.894817 ; Summary        ; Information ;    Test 2.2: Port 0 = 0xFF(255) write/read-back       303 ms   Pass   
+00:00:35.894819 ; Summary        ; Information ;    Test 2.3: Port 0 = 0x00(0) write/read-back        306 ms   Pass   
+00:00:35.894820 ; Summary        ; Information ;    Test 2.4: Port 1 = 0x55(85) write/read-back       300 ms   Pass   
+00:00:35.894821 ; Summary        ; Information ;    Test 2.5: Port 1 = 0xAA(170) write/read-back       303 ms   Pass   
+00:00:35.894822 ; Summary        ; Information ;    Test 2.6: Port 1 = 0xFF(255) write/read-back       303 ms   Pass   
+00:00:35.894824 ; Summary        ; Information ;    Test 2.7: Port 1 = 0x00(0) write/read-back        303 ms   Pass   
+00:00:35.894825 ; Summary        ; Information ;    Set 2.8: Port 1 = 0                               342 us   Pass   
+00:00:35.894826 ; Summary        ; Information ;    Set 2.8: Direction Port 0: Output, Port 1: Input       324 us   Pass   
+00:00:35.894827 ; Summary        ; Information ;    Set 2.8: Port 0 = 0                               149 us   Pass   
+00:00:35.894828 ; Summary        ; Information ;  3.0-3.4 GPIO Read-back                             8.52 s    Pass   
+00:00:35.894829 ; Summary        ; Information ;    Test 3.0: GPIO direction read-back (M1IO0..FLAG output, CTRL input)      2.43 s    Pass   
+00:00:35.894830 ; Summary        ; Information ;    Test 3.1: GPIO all High write/read-back          1.52 s    Pass   
+00:00:35.894831 ; Summary        ; Information ;    Test 3.2: GPIO all Low write/read-back           1.54 s    Pass   
+00:00:35.894833 ; Summary        ; Information ;    Test 3.3: GPIO M1IO0/S1IO8/FLAG High, M1IO1/S1IO9 Low write/read-back      1.51 s    Pass   
+00:00:35.894834 ; Summary        ; Information ;    Test 3.4: GPIO M1IO1/S1IO9 High, M1IO0/S1IO8/FLAG Low write/read-back      1.52 s    Pass   
+00:00:35.894835 ; Summary        ; Information ;    Set 3.5: Set GPIO = 0                             846 us   Pass   
+00:00:35.894836 ; Summary        ; Information ;  4.0-4.9 Bank Relays Route Verification             4.39 s    Pass   
+00:00:35.894837 ; Summary        ; Information ;    Test 4.0: Close BK1-CH0, BK2-CH1, BK3-CH2, BK4-CH3 (verify route)      1.07 s    Pass   
+00:00:35.894838 ; Summary        ; Information ;    Test 4.1: Close BK1-CH1, BK2-CH2, BK3-CH3, BK4-CH4 (verify route)       319 ms   Pass   
+00:00:35.894839 ; Summary        ; Information ;    Test 4.2: Close BK1-CH2, BK2-CH3, BK3-CH4, BK4-CH5 (verify route)       319 ms   Pass   
+00:00:35.894841 ; Summary        ; Information ;    Test 4.3: Close BK1-CH3, BK2-CH4, BK3-CH5, BK4-CH6 (verify route)       319 ms   Pass   
+00:00:35.894842 ; Summary        ; Information ;    Test 4.4: Close BK1-CH4, BK2-CH5, BK3-CH6, BK4-CH7 (verify route)       319 ms   Pass   
+00:00:35.894843 ; Summary        ; Information ;    Test 4.5: Close BK1-CH5, BK2-CH6, BK3-CH7, BK4-CH8 (verify route)       319 ms   Pass   
+00:00:35.894844 ; Summary        ; Information ;    Test 4.6: Close BK1-CH6, BK2-CH7, BK3-CH8, BK4-CH0 (verify route)       319 ms   Pass   
+00:00:35.894845 ; Summary        ; Information ;    Test 4.7: Close BK1-CH7, BK2-CH8, BK3-CH0, BK4-CH1 (verify route)       319 ms   Pass   
+00:00:35.894846 ; Summary        ; Information ;    Test 4.8: Close BK1-CH8, BK2-CH0, BK3-CH1, BK4-CH2 (verify route)       319 ms   Pass   
+00:00:35.894848 ; Summary        ; Information ;    Test 4.9: Open all banks (verify route)           767 ms   Pass   
+00:00:35.894849 ; Summary        ; Information ;  5.0-5.6 Special Modules Check                      1.07 s    Pass   
+00:00:35.894850 ; Summary        ; Information ;    Set 5.0: Turn-On 5VDC DUT Power                   232 us   Pass   
+00:00:35.894851 ; Summary        ; Information ;    Test 5.0: PWR Module bus voltage (0VDC), read Vdc       303 ms   Pass   
+00:00:35.894852 ; Summary        ; Information ;    Test 5.1: PWR Module zero current with no load, read I(mA)       159 ms   Pass   
+00:00:35.894853 ; Summary        ; Information ;    Test 5.2 ADC0 No voltage                          143 ms   Pass   
+00:00:35.894854 ; Summary        ; Information ;    Test 5.3 ADC1 No voltage                          159 ms   Pass   
+00:00:35.894855 ; Summary        ; Information ;    Test 5.4 VSYS voltage                             159 ms   Pass   
+00:00:35.894856 ; Summary        ; Information ;    Test 5.5 Temperature Check                        143 ms   Pass   
+00:00:35.894858 ; Summary        ; Information ;    Set 5.6  DAC Voltage                              572 us   Pass   
+00:00:35.894859 ; Summary        ; Information ;  6.0-6.6 Power Relays Actuation                     2.30 ms   Pass   
+00:00:35.894860 ; Summary        ; Information ;    Set 6.0: Open LPR1 and Close LPR2                 398 us   Pass   
+00:00:35.894861 ; Summary        ; Information ;    Set 6.1: Open LPR2 and Close LPR1                 326 us   Pass   
+00:00:35.894863 ; Summary        ; Information ;    Set 6.2: Open LPR1                                218 us   Pass   
+00:00:35.894864 ; Summary        ; Information ;    Set 6.3: Close HPR1                               197 us   Pass   
+00:00:35.894865 ; Summary        ; Information ;    Set 6.4: Open HPR1                                171 us   Pass   
+00:00:35.894866 ; Summary        ; Information ;    Set 6.5: Close SSR1                               174 us   Pass   
+00:00:35.894867 ; Summary        ; Information ;    Set 6.6: Open SSR1                                168 us   Pass   
+00:00:35.894869 ; Summary        ; Information ;  7.0-7.5 I2C and Serial Configuration Read-back        10.6 s    Pass   
+00:00:35.894870 ; Summary        ; Information ;    Test 7.0: Enable Master I2C (config read-back)      2.74 s    Pass   
+00:00:35.894871 ; Summary        ; Information ;    Test 7.1: Disable Master I2C (config read-back)       303 ms   Pass   
+00:00:35.894872 ; Summary        ; Information ;    Test 7.2: Serial Config O72 @ 115200 (config read-back)      1.82 s    Pass   
+00:00:35.894873 ; Summary        ; Information ;    Test 7.3: Serial Config N81 @ 38400 (config read-back)      1.82 s    Pass   
+00:00:35.894874 ; Summary        ; Information ;    Test 7.4: Serial Config E61 @ 19200 (config read-back)      1.84 s    Pass   
+00:00:35.894875 ; Summary        ; Information ;    Test 7.5: Serial Config N82 @ 57600 + Handshake (config read-back)      1.82 s    Pass   
+00:00:35.894876 ; Summary        ; Information ;    Set 7.6: Disable Serial Config                    303 ms   Pass   
+00:00:35.894878 ; Summary        ; Information ;  Set 8.0: Disable Master I2C                         303 ms   Pass   
+00:00:35.894879 ; Summary        ; Information ;  Set 8.0: Turn-OFF DUT Power                         419 us   Pass   
+00:00:35.894880 ; Summary        ; Information ; ------------------------------------------------------------------
+00:00:35.894882 ; Summary        ; Information ; --------- Test plan completed successfully in  35.8 s    ---------
