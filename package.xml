@@ -13,18 +13,22 @@
 
     Open source (MPL-2.0 License).
 
+    Validated on real hardware or against FTS Simulator,
+    see the README for details.
+
     Part of the First TestStation (FTS) project.
 
     <Status>Released</Status>
     <Hardware>FTS InterconnectIOBox</Hardware>
     <Links>
       <Link Name="FTS Website" Url="https://firstteststation.github.io/FTS_Website/" />
-      <Link Name="GitHub" Url="https://github.com/FirstTestStation/FTS-OpenTAP-InterconnectIOBox-Plugin" />
+      <Link Name="GitHub" Url="https://github.com/FirstTestStation/FTS_InterconnectIOBox_OpenTAP_Plugin" />
+      <Link Name="FTS Simulator" Url="https://github.com/FirstTestStation/FTS_SIMULATOR" />
     </Links>
   </Description>
 
   <Owner>FirstTestStation</Owner>
-  <SourceUrl>https://github.com/FirstTestStation/FTS-OpenTAP-InterconnectIOBox-Plugin</SourceUrl>
+  <SourceUrl>https://github.com/FirstTestStation/FTS_InterconnectIOBox_OpenTAP_Plugin</SourceUrl>
   <SourceLicense>MPL-2.0</SourceLicense>
 
   <Files>
